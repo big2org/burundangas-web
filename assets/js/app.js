@@ -47,6 +47,7 @@
       setTimeout(function(){var em=document.getElementById('email'); if(em) em.focus({preventScroll:true});},450);}
   });
   try{var mq=matchMedia('(prefers-color-scheme: dark)');var cb=function(ev){var saved=null;try{saved=localStorage.getItem('bg-theme')}catch(e){}if(!saved)applyTheme(ev.matches?'dark':'light');};mq.addEventListener?mq.addEventListener('change',cb):mq.addListener(cb);}catch(e){}
+  if(/onrender\.com$/.test(location.hostname)){document.querySelectorAll('meta[name="robots"]').forEach(function(m){m.setAttribute('content','noindex,nofollow');});}
   applyStyle(d.getAttribute('data-style')||'1');
   applyLang(d.getAttribute('lang')==='es'?'es':'en');
 })();
