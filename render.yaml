@@ -1,0 +1,25 @@
+# Render static site (free). Created via the Render dashboard/API; this file documents the setup.
+services:
+  - type: web
+    runtime: static
+    name: burundangas
+    repo: https://github.com/big2org/burundangas-web
+    branch: main
+    buildCommand: echo "static site, no build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /assets/fonts/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /assets/img/*
+        name: Cache-Control
+        value: public, max-age=604800
