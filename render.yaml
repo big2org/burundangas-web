@@ -1,4 +1,5 @@
-# Render static site (free). Created via the Render dashboard/API; this file documents the setup.
+# Render static sites (free). Created via the Render API; this file documents the setup.
+# main -> service 'burundangas' (burundangas.com); redesign -> service 'burundangas-preview' (noindex via JS on *.onrender.com).
 services:
   - type: web
     runtime: static
