@@ -260,3 +260,4 @@ html[lang="es"] .seg.lang .seg-thumb{transform:translateX(36px)}
 .pick:hover{transform:scale(1.08);background:var(--text);color:var(--bg)}
 .maker{font-size:12px;color:var(--muted);font-weight:600}
 header.site .bar{min-width:0}.wordmark{min-width:0;flex-shrink:1;overflow:hidden}
+.skyline,.step-art{display:none}
