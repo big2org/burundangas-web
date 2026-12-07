@@ -104,7 +104,7 @@
         var burst=(b.items||b.loco[0]).slice(0,3).map(function(id,i){var q=PRODUCTS[id];return q?'<img class="p p'+(i+1)+'" src="'+esc(q.image)+'" alt="">':''}).join('');
         return '<article class="card bgk-box c-'+b.k+(b.st==='soon'?' is-soon':'')+'" data-cat="'+b.cat+'" data-box="'+b.id+'" data-combo="0" style="--ribbon:'+b.ribbon+'">'+
           '<div class="ph bgk-bph"><span class="badge'+(b.st==='soon'?' b-soon':'')+'">'+esc(t(b.st==='soon'?'soon':'launch'))+'</span>'+(b.cold?'<span class="bgk-cold">\u2744 '+esc(t('cold'))+'</span>':'')+
-          '<img class="kraft-box" src="/assets/img/illus/kraft-box.svg?v=13" alt="'+esc(c[0])+'" width="280" height="236" loading="lazy"><div class="burst" aria-hidden="true">'+burst+'</div><span class="bgk-ribbon">No. '+b.no+'</span></div>'+
+          '<img class="kraft-box" src="/assets/img/illus/'+(ix%2===0?'kraft-box-flag':'kraft-box')+'.svg?v=15" alt="'+esc(c[0])+'" width="280" height="236" loading="lazy"><div class="burst" aria-hidden="true">'+burst+'</div><span class="bgk-ribbon">No. '+b.no+'</span></div>'+
           '<div class="body"><span class="maker">Burundangas \u00b7 '+esc(T[lang()].cats.box)+'</span><h3>'+esc(c[0])+'</h3><div class="tag">'+esc(c[1])+'</div><p>'+esc(c[2])+'</p>'+
           (b.loco?combo(b.loco[0])+'<button type="button" class="bgk-shuffle" data-shuffle>\u21bb '+esc(t('shuffle'))+'</button>':'<p class="bgk-ih">'+esc(t('inside'))+' \u00b7 '+b.items.length+' '+esc(t('items'))+'</p>'+thumbs(b.items))+
           '<div class="bgk-buy"><span class="bgk-price">'+money(p.price)+' <small>'+esc(t('demo'))+'</small></span><button type="button" class="bgk-add" data-product-id="'+b.id+'" data-add-to-cart>'+esc(t('add'))+'</button></div>'+
