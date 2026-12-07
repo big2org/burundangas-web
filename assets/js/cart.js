@@ -60,6 +60,7 @@
       giftH: 'Send as a gift', giftShip: 'Ship to someone else', giftShipH: 'Recipient', giftFname: 'Recipient first name', giftLname: 'Recipient last name',
       giftMsg: 'Gift message (optional)', giftHide: 'Hide prices / gift receipt', giftDate: 'Preferred delivery date (optional note)', giftDateShort: 'Deliver around',
       giftDateHelp: 'Demo only — this is a note, not a scheduled delivery.', giftDemoNote: 'Gift details stay in this browser. Nothing is sent anywhere.',
+      giftFromNote: 'You can order from anywhere, including Panamá. We only ship to a US address. Paying from Panamá? Use Yappy, Clave, Kuara or ACH Panamá at the payment step (demo).',
       giftTo: 'Gift to', giftReceiptOn: 'Gift receipt (prices hidden on the packing slip)', giftMsgLbl: 'Message', giftSlipH: 'Gift receipt preview (no prices)',
       giftDemoMsg: 'Happy birthday from all of us at Burundangas!',
       payg_cardlink: 'Card & Link', payg_us: 'US wallets', payg_pa: 'Panamá',
@@ -94,6 +95,7 @@
       giftH: 'Enviar como regalo', giftShip: 'Enviar a otra persona', giftShipH: 'Destinatario', giftFname: 'Nombre del destinatario', giftLname: 'Apellido del destinatario',
       giftMsg: 'Mensaje de regalo (opcional)', giftHide: 'Ocultar precios / recibo de regalo', giftDate: 'Fecha de entrega preferida (nota opcional)', giftDateShort: 'Entregar cerca de',
       giftDateHelp: 'Solo demo — es una nota, no una entrega programada.', giftDemoNote: 'Los datos del regalo se quedan en este navegador. No se envía nada.',
+      giftFromNote: 'Puedes pedir desde cualquier lugar, incluso desde Panamá. El envío es solo a una dirección en EE. UU. ¿Pagas desde Panamá? En el paso de pago están Yappy, Clave, Kuara y ACH Panamá (demo).',
       giftTo: 'Regalo para', giftReceiptOn: 'Recibo de regalo (sin precios en el empaque)', giftMsgLbl: 'Mensaje', giftSlipH: 'Vista previa del recibo de regalo (sin precios)',
       giftDemoMsg: '¡Feliz cumpleaños de parte de Burundangas!',
       payg_cardlink: 'Tarjeta y Link', payg_us: 'Billeteras de EE. UU.', payg_pa: 'Panamá',
@@ -117,6 +119,7 @@
       proto: 'SOLO PROTOTIPO. Aquí no se cobra nada y ninguna venta es real.',
       checkoutH: 'Pagar ya mi fren', contPay: 'Seguir al pago', empty2: 'Tu jaba está vacía, no hay nada que pagar todavía mi fren.',
       giftShip: 'Enviar a otra persona', giftDemoNote: 'Los datos del regalo se quedan en este navegador. No se envía nada mi fren',
+      giftFromNote: 'Puedes pedir desde donde sea, incluso desde Panamá. El envío es solo a una dirección en EE. UU. ¿Pagas desde Panamá? En el paso de pago están Yappy, Clave, Kuara y ACH Panamá (demo) mi fren',
       giftDemoMsg: '¡Feliz cumpleaños de parte de Burundangas mi fren!',
       payDemo: 'Demo — este método de pago se habilita cuando abramos mi fren', payDemoShort: 'demo, sin cargo',
       payBtn: 'Pagar ya {t} mi fren (demo)', confH: '¡Gracias mi fren! Esto fue un pedido demo', confBtn: 'Volver a las cajas',
@@ -409,7 +412,7 @@
       b.innerHTML = ICON_BAG + '<span class="bgc-badge" hidden>0</span>';
       host.appendChild(b);
     }
-    var sub = document.querySelector('header.site .subbar'); // mobile EN header: the main row is full, so the bag sits in the sub row
+    var sub = document.querySelector('header.site .subbar-cta') || document.querySelector('header.site .subbar');
     if (sub && !sub.querySelector('.bgc-icon')) {
       var b2 = document.createElement('button'); b2.type = 'button'; b2.className = 'bgc-icon bgc-icon-sub'; b2.setAttribute('data-bgc-open', '');
       b2.innerHTML = ICON_BAG + '<span class="bgc-badge" hidden>0</span>'; sub.appendChild(b2);

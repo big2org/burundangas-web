@@ -180,6 +180,12 @@ window.BG_I18N={
 "gifts.h2": "Send a bit of Panama to your loved ones in the United States!",
 "gifts.lead": "Input your loved one's address and surprise them with a Burundangas Birthday Box!",
 "gifts.how": "At checkout, choose “Ship to someone else” to add a recipient address, an optional note, a gift receipt and a delivery-date note. Demo only: details stay in this browser.",
+"gifts.panama": "In Panamá? Order here and we ship it straight to their door in the USA.",
+"gifts.stepsAria": "How sending a gift works",
+"gifts.step1": "Pick a box",
+"gifts.step2": "Enter their US address",
+"gifts.step3": "We deliver via UPS",
+
 "gifts.more": "See the gift boxes",
 "f.gifts": "Gift boxes",
 "title.gifts": "Gift boxes · Burundangas",
@@ -200,6 +206,8 @@ window.BG_I18N={
 "cta.join": "Join the waitlist",
 "a.navm": "Sections",
 "cta.joinshort": "Waitlist",
+"cta.sendfriend": "SEND TO A FRIEND IN USA!",
+
 "pop.close": "Close",
 "pop.h": "¡Qué <em>Xopa</em>!",
 "pop.lede": "Leave us your email",
@@ -409,6 +417,12 @@ window.BG_I18N={
 "gifts.h2": "¡Mándale un poquito de Panamá a los tuyos en Estados Unidos!",
 "gifts.lead": "Escribe la dirección de tu ser querido y sorpréndelo con una Caja de Cumpleaños Burundangas.",
 "gifts.how": "Al pagar, elige “Enviar a otra persona” para poner la dirección, un mensaje opcional, un recibo de regalo y una nota de fecha de entrega. Solo demo: los datos se quedan en este navegador.",
+"gifts.panama": "¿Estás en Panamá? Pídelo aquí y se lo llevamos a su casa en Estados Unidos.",
+"gifts.stepsAria": "Cómo enviar un regalo",
+"gifts.step1": "Escoge una caja",
+"gifts.step2": "Pon su dirección en EE. UU.",
+"gifts.step3": "Lo entregamos por UPS",
+
 "gifts.more": "Ver las cajas de regalo",
 "f.gifts": "Cajas de regalo",
 "title.gifts": "Cajas de regalo · Burundangas",
@@ -429,6 +443,8 @@ window.BG_I18N={
 "cta.join": "Únete a la lista",
 "a.navm": "Secciones",
 "cta.joinshort": "Lista",
+"cta.sendfriend": "¡MÁNDASELO A UN PANA EN USA!",
+
 "pop.close": "Cerrar",
 "pop.h": "¡Qué <em>Xopa</em>!",
 "pop.lede": "Déjanos tu email",

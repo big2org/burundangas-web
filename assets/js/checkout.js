@@ -34,7 +34,7 @@
 
   function giftOn() { return !!(S.gift && S.gift.on); }
   function giftToggleHTML() {
-    return '<label class="bgc-chk bgc-gift-toggle"><input type="checkbox" data-k="gift.on"' + (giftOn() ? ' checked' : '') + '><span>' + esc(t('giftShip')) + '</span></label><p class="bgc-fine gift-demo">' + esc(t('giftDemoNote')) + '</p>';
+    return '<label class="bgc-chk bgc-gift-toggle"><input type="checkbox" data-k="gift.on"' + (giftOn() ? ' checked' : '') + '><span>' + esc(t('giftShip')) + '</span></label><p class="bgc-fine gift-from">' + esc(t('giftFromNote')) + '</p><p class="bgc-fine gift-demo">' + esc(t('giftDemoNote')) + '</p>';
   }
   function giftExtrasHTML() {
     if (!giftOn()) return '';

@@ -96,10 +96,21 @@ html[lang="es"] .seg.lang .seg-thumb{transform:translateX(34px)}
 html[data-theme="dark"] .theme-btn .i-moon{display:block}
 html[data-theme="dark"] .theme-btn .i-sun{display:none}
 .cta-desk{display:none}
-.subbar{display:flex;align-items:center;gap:8px;max-width:1200px;margin:0 auto;padding:0 14px 9px}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
 .chips::-webkit-scrollbar{display:none}
 .chips a{flex:none;font-size:12.5px;font-weight:700;text-decoration:none;color:var(--text);padding:6px 12px;border-radius:999px;background:var(--ctrl-bg)}
+
+/* Send-to-a-friend CTA: teal/gold, distinct from red Waitlist */
+.btn.send-friend{background:#14A3A0;color:#fff;border:1.5px solid #0E7C7A;box-shadow:0 2px 0 #F6C343,0 4px 10px rgba(20,163,160,.22);font-weight:800;letter-spacing:.04em;text-align:center;line-height:1.15;white-space:normal;gap:6px;max-width:100%}
+.btn.send-friend:hover{background:#0E8E8B;color:#fff;filter:none}
+.btn.send-friend .send-ico{flex:none}
+html[data-theme="dark"] .btn.send-friend{background:#14A3A0;color:#fff;border-color:#0E7C7A}
+.subbar{display:flex;flex-direction:column;align-items:stretch;gap:8px;max-width:1200px;margin:0 auto;padding:0 12px 10px}
+.subbar-cta{display:flex;align-items:center;gap:8px;min-width:0}
+.subbar-cta .send-friend{flex:1 1 auto;min-width:0;padding:8px 10px;font-size:11px;letter-spacing:.03em}
+.subbar-cta .btn.xs{flex:none}
+.subbar .chips{width:100%;flex:none;min-width:0}
+@media (max-width:389px){.subbar-cta .send-friend{font-size:10px;padding:8px 8px;letter-spacing:.02em}.subbar-cta .send-ico{display:none}}
 
 /* hero */
 .hero{position:relative;background:var(--hero-bg);border-bottom:1px solid var(--line);overflow:hidden}
@@ -206,12 +217,14 @@ footer .dia{filter:none}
 }
 @media (min-width:960px){
  .wrap{padding:0 48px}
- header.site .bar{height:66px;padding:0 32px;gap:22px}
+ header.site .bar{height:auto;min-height:66px;padding:0 32px;gap:12px}
  .wordmark{font-size:21px}
- nav.main{display:flex;gap:26px;margin-left:12px}
+ nav.main{display:flex;gap:10px;margin-left:8px;flex-wrap:nowrap;min-width:0;flex:1 1 auto;overflow-x:auto}
+ nav.main a{white-space:nowrap;font-size:13px}
  .subbar{display:none}
  .cta-desk{display:inline-flex}
- .controls{margin-left:auto}
+ .btn.send-friend.cta-desk{margin-left:auto;padding:9px 14px;font-size:12.5px;flex:none;max-width:14.5rem}
+ .controls{margin-left:0;flex:none}
  .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch;min-height:620px;padding:0 0 0 max(48px,calc((100vw - 1200px)/2 + 48px))}
  .hero-copy{order:1;padding:72px 40px 72px 0;align-self:center}
  .hero-img{order:2}
@@ -391,3 +404,9 @@ html[data-style="2"] .hero h1 em{color:var(--accent-text,#A3192A);font-style:nor
 .disc-h{font-family:var(--display);font-size:clamp(1.35rem,4.4vw,2.1rem);line-height:1.18;font-weight:800;letter-spacing:-.01em;margin:0 0 26px;text-wrap:balance}
 .disc-ok{min-width:200px;font-size:1.05rem}
 @media (max-width:620px){.disc-dialog{padding:6px 18px 24px;border-radius:18px}.disc-band{margin:0 -18px 6px;height:18px}.disc-ok{width:100%}}
+
+@media (min-width:960px) and (max-width:1179px){
+ nav.main{gap:8px}
+ nav.main a{font-size:12.5px}
+ .btn.send-friend.cta-desk{font-size:11px;padding:8px 10px;max-width:11.2rem}
+}
