@@ -264,11 +264,14 @@ header.site .bar{min-width:0}.wordmark{min-width:0;flex-shrink:1;overflow:hidden
 
 /* shared fallbacks for brand strip, bursting packs, contents (Style 3 classic) */
 .brands{padding:40px 0}
-.logo-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 24px;list-style:none;margin:0;padding:0}
-.logo-row li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 16px}
+.logo-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));justify-items:center;gap:16px 20px;list-style:none;margin:0;padding:0}
+.logo-row li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px 10px;width:100%;box-sizing:border-box}
 .logo-row img{height:44px;width:auto;max-width:130px;object-fit:contain}
 .logo-row .pack{height:64px}
-.logo-row span{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.logo-row span{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);text-align:center;line-height:1.25}
+html[data-theme="dark"] .logo-row li.on-light{background:#F4EDE2}
+html[data-theme="dark"] .logo-row li.on-light span{color:#3A342C}
+@media (max-width:799px){.logo-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 .brands .fine{text-align:center;max-width:640px;margin:16px auto 0;font-size:13px;color:var(--muted)}
 .card .box-lid{display:block;width:100%;height:auto;object-fit:cover}
 .card .burst{position:absolute;inset:0;pointer-events:none;z-index:1}
