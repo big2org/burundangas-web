@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200">
+<ellipse cx="210" cy="188" rx="190" ry="8" fill="#000" opacity=".15"/>
+<!-- roof boxes -->
+<g stroke="#1C1B1A" stroke-width="4" stroke-linejoin="round"><rect x="92" y="14" width="62" height="38" rx="6" fill="#F6C343"/><rect x="160" y="22" width="52" height="30" rx="6" fill="#14A3A0"/><rect x="218" y="8" width="70" height="44" rx="6" fill="#F28C28"/><path d="M92 28h62M218 22h70" stroke-width="3"/></g>
+<path d="M82 54h220" stroke="#1C1B1A" stroke-width="5" stroke-linecap="round"/>
+<!-- body -->
+<path d="M30 150V92c0-14 8-24 22-26h232c14 0 24 8 30 22l36 32c6 6 10 12 10 22v8c0 4-3 8-8 8H38c-5 0-8-3-8-8Z" fill="#9E2628" stroke="#1C1B1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M30 118h344" stroke="#F6C343" stroke-width="9"/><path d="M30 132h344" stroke="#14A3A0" stroke-width="6"/><path d="M30 142h350" stroke="#F28C28" stroke-width="5"/>
+<!-- windows -->
+<g fill="#CFEFEA" stroke="#1C1B1A" stroke-width="4" stroke-linejoin="round"><rect x="46" y="76" width="44" height="32" rx="8"/><rect x="100" y="76" width="44" height="32" rx="8"/><rect x="154" y="76" width="44" height="32" rx="8"/><rect x="208" y="76" width="44" height="32" rx="8"/><path d="M262 76h30c8 0 14 4 18 10l16 22h-64Z"/></g>
+<!-- mola stripe on hood -->
+<path d="M318 112 340 128 362 112" fill="none" stroke="#F6C343" stroke-width="4" stroke-linecap="round"/>
+<circle cx="378" cy="130" r="6" fill="#F6C343" stroke="#1C1B1A" stroke-width="3"/>
+<!-- wheels -->
+<g stroke="#1C1B1A" stroke-width="5"><circle cx="100" cy="158" r="26" fill="#1C1B1A"/><circle cx="326" cy="158" r="26" fill="#1C1B1A"/></g>
+<g fill="#F6F2EB"><circle cx="100" cy="158" r="11"/><circle cx="326" cy="158" r="11"/></g>
+<g fill="#9E2628"><circle cx="100" cy="158" r="4"/><circle cx="326" cy="158" r="4"/></g>
+</svg>
