@@ -33,7 +33,7 @@
       { id: '2day', base: 16.95, perLb: 1.05, minDays: 2, maxDays: 2 },
       { id: 'next', base: 29.95, perLb: 1.7, minDays: 1, maxDays: 1 }
     ],
-    express: ['applepay', 'gpay', 'link'],
+    express: ['card', 'yappy', 'applepay', 'gpay', 'link'],
     paths: /^\/es(\/|$)/.test(location.pathname) ? { cart: '/es/carrito/', checkout: '/es/pagar/', home: '/es/' } : { cart: '/cart/', checkout: '/checkout/', home: '/' }
   };
 
@@ -48,7 +48,7 @@
       pack12: '12-pack', box: 'Box', also: 'You may also like', addShort: 'Add',
       itemsLbl: 'Items', subtotal: 'Subtotal', savings: 'You save', promo: 'Promo code', apply: 'Apply', promoOk: 'Code {c} applied: {pct}% off', promoBad: 'That code is not valid (demo code: QUEXOPA)',
       promoLine: 'Promo ({c})', finePage: 'Shipping and taxes are calculated at checkout.', checkout: 'Checkout', viewCart: 'View cart', or: 'or express checkout',
-      applepay: 'Apple Pay', gpay: 'Google Pay', link: 'Link', weight: 'Order weight', pkgs1: '1 package', pkgsN: '{n} packages', est: 'est.',
+      applepay: 'Apple Pay', gpay: 'Google Pay', link: 'Link', card: 'Credit / Debit card', yappy: 'Yappy', weight: 'Order weight', pkgs1: '1 package', pkgsN: '{n} packages', est: 'est.',
       overw: 'This order is {w}, over our {m} per-order limit. Remove some items to continue.', stock: 'In stock', shipsBy: 'Ships by {d}', demoPrice: 'demo price',
       cartH: 'Your cart', cartSub: 'Review your items, then check out.', lineTotal: 'Line total', shipping: 'Shipping', tax: 'Estimated tax (demo {r}%)', total: 'Total', free: 'FREE', calcNext: 'Calculated at checkout',
       proto: 'PROTOTYPE ONLY. No payment is processed and no sales are real.',
@@ -69,7 +69,7 @@
       payDemo: 'Demo — this payment method will be enabled at launch', payDemoShort: 'demo, not charged',
       payH: 'Payment', secured: 'Demo checkout', cardTab: 'Card', cardNo: 'Card number', exp: 'Expiration', cvc: 'CVC', cardName: 'Name on card', pzip: 'ZIP',
       payNote: 'Prototype: no payment is processed. Methods shown here will be enabled at launch.',
-      expressNote: 'Express buttons are demos: they fill in demo details and skip ahead to review.', payBtn: 'Pay {t} (demo)', placing: 'Placing demo order…',
+      expressNote: 'Demo only. Card and Yappy open checkout with that method preselected. Apple Pay, Google Pay and Link fill demo details and skip to review.', payBtn: 'Pay {t} (demo)', placing: 'Placing demo order…',
       ship2: 'Ship to', method: 'Method', payWith: 'Payment', payCard: 'Card (demo, not charged)', payExpress: '{m} (demo, not charged)', contact: 'Contact',
       confH: 'Thank you! This was a demo order', confProto: 'PROTOTYPE ONLY: no payment was processed, no sales are real.', confP: 'Nothing was charged and nothing will ship. Order number:', confBtn: 'Back to the boxes',
       summary: 'Order summary', showSum: 'Show order summary', hideSum: 'Hide order summary', empty2: 'Your cart is empty, so there is nothing to check out yet.', terms: 'I understand this is a prototype and no real order is placed.'
@@ -83,7 +83,7 @@
       pack12: 'Paquete de 12', box: 'Caja', also: 'Quizás te guste', addShort: 'Agregar',
       itemsLbl: 'Items', itemsLbl: 'Artículos', subtotal: 'Subtotal', savings: 'Ahorras', promo: 'Código promocional', apply: 'Aplicar', promoOk: 'Código {c} aplicado: {pct}% menos', promoBad: 'Ese código no es válido (código demo: QUEXOPA)',
       promoLine: 'Promo ({c})', finePage: 'El envío y los impuestos se calculan al pagar.', checkout: 'Pagar', viewCart: 'Ver carrito', or: 'o pago exprés',
-      applepay: 'Apple Pay', gpay: 'Google Pay', link: 'Link', weight: 'Peso del pedido', pkgs1: '1 paquete', pkgsN: '{n} paquetes', est: 'est.',
+      applepay: 'Apple Pay', gpay: 'Google Pay', link: 'Link', card: 'Tarjeta de crédito / débito', yappy: 'Yappy', weight: 'Peso del pedido', pkgs1: '1 paquete', pkgsN: '{n} paquetes', est: 'est.',
       overw: 'Este pedido pesa {w}, más del límite de {m} por pedido. Quita algunos artículos para continuar.', stock: 'Disponible', shipsBy: 'Sale el {d}', demoPrice: 'precio demo',
       cartH: 'Tu carrito', cartSub: 'Revisa tus artículos y luego paga.', lineTotal: 'Total del artículo', shipping: 'Envío', tax: 'Impuesto estimado (demo {r}%)', total: 'Total', free: 'GRATIS', calcNext: 'Se calcula al pagar',
       proto: 'SOLO PROTOTIPO. No se procesa ningún pago y ninguna venta es real.',
@@ -104,7 +104,7 @@
       payDemo: 'Demo — este método de pago se habilitará en el lanzamiento', payDemoShort: 'demo, sin cargo',
       payH: 'Pago', secured: 'Pago de demostración', cardTab: 'Tarjeta', cardNo: 'Número de tarjeta', exp: 'Vencimiento', cvc: 'CVC', cardName: 'Nombre en la tarjeta', pzip: 'ZIP',
       payNote: 'Prototipo: no se procesa ningún pago. Estos métodos se habilitarán en el lanzamiento.',
-      expressNote: 'Los botones exprés son demo: llenan datos de prueba y saltan a revisar.', payBtn: 'Pagar {t} (demo)', placing: 'Procesando pedido demo…',
+      expressNote: 'Solo demo. Tarjeta y Yappy abren el pago con ese método ya elegido. Apple Pay, Google Pay y Link llenan datos de prueba y saltan a revisar.', payBtn: 'Pagar {t} (demo)', placing: 'Procesando pedido demo…',
       ship2: 'Enviar a', method: 'Método', payWith: 'Pago', payCard: 'Tarjeta (demo, sin cargo)', payExpress: '{m} (demo, sin cargo)', contact: 'Contacto',
       confH: '¡Gracias! Este fue un pedido demo', confProto: 'SOLO PROTOTIPO: no se procesó ningún pago, ninguna venta es real.', confP: 'No se cobró nada y no se enviará nada. Número de pedido:', confBtn: 'Volver a las cajas',
       summary: 'Resumen del pedido', showSum: 'Mostrar resumen del pedido', hideSum: 'Ocultar resumen del pedido', empty2: 'Tu carrito está vacío, no hay nada que pagar todavía.', terms: 'Entiendo que esto es un prototipo y no se hace ningún pedido real.'
@@ -333,14 +333,19 @@
   }
   function overweightHTML(tt) { return tt.overweight ? '<div class="bgc-warn" role="alert">' + esc(t('overw', { w: fmtWeight(tt.orderOz), m: fmtWeight(CONFIG.orderMaxOz) })) + '</div>' : ''; }
   var EXICON = {
+    card: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M2.5 9.5h19"/><path d="M6 15h4" stroke-linecap="round"/></svg>',
+    yappy: '',
     applepay: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.8-3.5.8s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2.1-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-.9-2.5-3.8ZM14.1 5.9c.6-.8 1.1-1.8 1-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2-.5 2.7-1.3Z"/></svg>',
     gpay: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#4285F4"/><path d="M12 7.5v9M7.5 12h9" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
     link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>'
   };
   function expressHTML(attr) {
     return '<div class="bgc-express" role="group" aria-label="' + esc(t('or')) + '">' + CONFIG.express.map(function (m) {
-      var cls = m === 'applepay' ? 'ap' : m === 'gpay' ? 'gp' : 'lk';
-      return '<button type="button" class="bgc-ex ' + cls + '" ' + attr + '="' + m + '" aria-label="' + esc(t(m) + ' (demo)') + '">' + EXICON[m] + '<span>' + esc(t(m)) + '</span></button>';
+      var cls = m === 'applepay' ? 'ap' : m === 'gpay' ? 'gp' : m === 'link' ? 'lk' : m === 'card' ? 'cc' : m === 'yappy' ? 'yp' : m;
+      var label = m === 'yappy'
+        ? '<span class="bgc-ex-word">Yappy</span>'
+        : '<span>' + esc(t(m)) + '</span>';
+      return '<button type="button" class="bgc-ex ' + cls + '" ' + attr + '="' + m + '" aria-label="' + esc(t(m) + ' (demo)') + '">' + (EXICON[m] || '') + label + '</button>';
     }).join('') + '</div>';
   }
   function promoHTML(tt) {

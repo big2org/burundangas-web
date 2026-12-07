@@ -223,13 +223,17 @@ html[data-style="1"][data-theme="dark"] .btn.ghost{color:#fff}
  html[data-style="1"] .hero-burst .p1{width:28vw;right:2%;bottom:12%}
  html[data-style="1"] .hero-burst .p2{width:24vw;left:2%;bottom:16%}
  html[data-style="1"] .frozen .burst{display:none}
+ html[data-style="1"] .hero{min-height:auto;align-items:flex-start}
+ html[data-style="1"] .hero-grid{padding:20px 16px 48px}
+ html[data-style="1"] .hero-copy{padding:12px 8px 20px}
 }
 @media (max-width:639px){
  html[data-style="1"] .ti{flex-direction:row;text-align:left;justify-content:flex-start;padding:12px 14px;gap:12px;font-size:13px}
  html[data-style="1"] .ti svg{width:22px;height:22px}
  html[data-style="1"] .zones{grid-template-columns:1fr}
- html[data-style="1"] .hero{min-height:auto}
- html[data-style="1"] .hero-grid{padding:88px 20px 96px}
+ html[data-style="1"] .hero{min-height:auto;align-items:flex-start}
+ html[data-style="1"] .hero-grid{padding:16px 16px 48px}
+ html[data-style="1"] .hero-copy{padding:8px 4px 16px}
 }
 @media (prefers-reduced-motion:reduce){
  html[data-style="1"] .hero-burst .p,html[data-style="1"] .card .burst .p,html[data-style="1"] .blobs i{animation:none!important}
