@@ -180,7 +180,8 @@ html[data-style="3"][data-theme="dark"] .logo-row li.on-light span{color:#3A342C
 @media (max-width:799px){html[data-style="3"] .logo-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 html[data-style="3"] .brands .fine{text-align:center;max-width:640px;margin:16px auto 0;font-size:13px;color:var(--muted)}
 html[data-style="3"] .card .ph{position:relative;overflow:visible}
-html[data-style="3"] .card .box-lid{width:100%;height:auto;object-fit:cover;border-radius:22px 22px 0 0}
+html[data-style="3"] .card .ph{display:flex;align-items:flex-end;justify-content:center;padding:18px 14px 0;min-height:210px}
+html[data-style="3"] .card .kraft-box{width:74%;height:auto;object-fit:contain;border-radius:0}
 html[data-style="3"] .card .burst{position:absolute;inset:0;pointer-events:none;z-index:2}
 html[data-style="3"] .card .burst .p{position:absolute;height:auto;width:28%;filter:drop-shadow(0 10px 12px rgba(0,0,0,.25))}
 html[data-style="3"] .card .burst .p1{left:4%;bottom:6%;transform:rotate(-12deg);width:32%}
