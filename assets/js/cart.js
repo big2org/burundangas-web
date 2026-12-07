@@ -357,7 +357,7 @@
       h += '<div class="bgc-row"><span>' + esc(t('shipping')) + '</span><span>' + (tt.shipping == null ? esc(t('calcNext')) : (tt.shipping === 0 ? '<b style="color:var(--c-ok)">' + esc(t('free')) + '</b>' : money(tt.shipping))) + '</span></div>';
       h += '<div class="bgc-row"><span>' + esc(t('tax', { r: (CONFIG.taxRate * 100).toFixed(0) })) + '</span><span>' + money(tt.tax) + '</span></div>';
       h += '<div class="bgc-row total"><span>' + esc(t('total')) + '</span><span>' + money(tt.total) + '</span></div>';
-    } else {
+    } else if (!opts.detailsOnly) {
       h += '<div class="bgc-row total"><span>' + esc(t('subtotal')) + '</span><span>' + money(tt.subtotal) + '</span></div>';
     }
     return h;
@@ -380,16 +380,18 @@
     var scroll = body.scrollTop;
     if (!tt.lines.length) {
       ship.innerHTML = ''; body.innerHTML = '<div class="bgc-empty"><h3>' + esc(t('empty')) + '</h3><p>' + esc(t('emptyP')) + '</p><a class="bgc-btn" href="' + CONFIG.paths.home + '#boxes" data-bgc-close>' + esc(t('shop')) + '</a></div>' + upsellHTML(3);
-      foot.innerHTML = ''; foot.hidden = true; return;
+      foot.innerHTML = ''; foot.hidden = true; body.scrollTop = 0; return;
     }
     foot.hidden = false;
     ship.innerHTML = shipBarHTML(tt);
-    body.innerHTML = '<ul class="bgc-lines">' + tt.lines.map(function (l) { return lineHTML(l); }).join('') + '</ul>' + upsellHTML(3);
+    body.innerHTML = '<ul class="bgc-lines">' + tt.lines.map(function (l) { return lineHTML(l); }).join('') + '</ul>' + upsellHTML(3) +
+      '<div class="bgc-dextras">' + promoHTML(tt) + totalsRowsHTML(tt, { detailsOnly: true }) +
+      '<p class="bgc-fine">' + esc(weightLine(tt)) + '. ' + esc(t('finePage')) + '</p>' + overweightHTML(tt) +
+      '<div class="bgc-or">' + esc(t('or')) + '</div>' + expressHTML('data-bgc-express') +
+      '<div class="bgc-links"><a class="bgc-link" href="' + CONFIG.paths.cart + '">' + esc(t('viewCart')) + '</a><button type="button" class="bgc-link" data-bgc-close>' + esc(t('cont')) + '</button></div></div>';
     body.scrollTop = scroll;
-    foot.innerHTML = promoHTML(tt) + totalsRowsHTML(tt) + '<p class="bgc-fine">' + esc(weightLine(tt)) + '. ' + esc(t('finePage')) + '</p>' + overweightHTML(tt) +
-      '<a class="bgc-btn block' + '" href="' + CONFIG.paths.checkout + '"' + (tt.overweight ? ' aria-disabled="true" onclick="return false" style="opacity:.5"' : '') + '>' + esc(t('checkout')) + '</a>' +
-      '<div class="bgc-or">' + esc(t('or')) + '</div>' + expressHTML('data-bgc-express').replace('class="bgc-express"', 'class="bgc-express" style="margin-top:0"') +
-      '<div class="bgc-links"><a class="bgc-link" href="' + CONFIG.paths.cart + '">' + esc(t('viewCart')) + '</a><button type="button" class="bgc-link" data-bgc-close>' + esc(t('cont')) + '</button></div>';
+    foot.innerHTML = '<div class="bgc-row total"><span>' + esc(t('subtotal')) + '</span><span>' + money(tt.subtotal) + '</span></div>' +
+      '<a class="bgc-btn block" href="' + CONFIG.paths.checkout + '"' + (tt.overweight ? ' aria-disabled="true" onclick="return false" style="opacity:.5"' : '') + '>' + esc(t('checkout')) + '</a>';
   }
   function focusables() { return Array.prototype.filter.call(drawer.querySelectorAll('a[href],button:not([disabled]),input,[tabindex]:not([tabindex="-1"])'), function (e) { return e.offsetParent !== null; }); }
   function open() {
