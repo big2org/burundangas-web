@@ -1,0 +1,76 @@
+{
+  "rating": 4.8,
+  "count": "1,000+",
+  "reviews": [
+    {
+      "name": "María G.",
+      "city": "Brooklyn, NY",
+      "stars": 5,
+      "date": "2026-11-18",
+      "text": "I get my little Panama refill every 20 days and I never forget the step."
+    },
+    {
+      "name": "Luis R.",
+      "city": "Albany, NY",
+      "stars": 5,
+      "date": "2026-10-09",
+      "text": "The kraft box landed on my stoop and I swear I could smell home. From Chorrera straight to Albany, New York."
+    },
+    {
+      "name": "Ana P.",
+      "city": "Miami, FL",
+      "stars": 5,
+      "date": "2026-11-02",
+      "text": "The platanitos were gone in a day, and the mafá disappeared even faster. Tastes like the corner store after school."
+    },
+    {
+      "name": "Kevin M.",
+      "city": "Los Angeles, CA",
+      "stars": 4,
+      "date": "2026-09-28",
+      "text": "Café Durán in the mornings, still in that kraft box on my counter. Not every item was my favorite, but the ones I loved I already want again."
+    },
+    {
+      "name": "Sofía L.",
+      "city": "Chicago, IL",
+      "stars": 5,
+      "date": "2026-10-21",
+      "text": "Las cocadas y los huevitos de leche me devolvieron a la casa de mi tía. Hasta el Café Durán llegó como debe ser."
+    },
+    {
+      "name": "Carmen D.",
+      "city": "Orlando, FL",
+      "stars": 5,
+      "date": "2026-08-30",
+      "text": "I almost didn't believe the tamales would travel, but they tasted like Sunday at my mom's. Please don't ever stop the comfort box."
+    },
+    {
+      "name": "Jairo S.",
+      "city": "Houston, TX",
+      "stars": 5,
+      "date": "2026-11-26",
+      "text": "Mafá and platanitos for the game, and nobody left until the bag was empty. The kraft box looks good enough to leave out on the table."
+    },
+    {
+      "name": "Nicole B.",
+      "city": "New Jersey",
+      "stars": 4,
+      "date": "2026-09-14",
+      "text": "Pedí la caja por los platanitos y me quedé por las cocadas. Un 4 porque quiero más tamales la próxima, pero ya quiero repetir."
+    },
+    {
+      "name": "Diego T.",
+      "city": "Los Angeles, CA",
+      "stars": 5,
+      "date": "2026-12-01",
+      "text": "Huevitos de leche in Los Angeles in December. I hid the last two and I am not sorry."
+    },
+    {
+      "name": "Rosa M.",
+      "city": "Miami, FL",
+      "stars": 5,
+      "date": "2026-11-08",
+      "text": "El tamal y el Café Durán, en una caja de cartón kraft, como si alguien en Panamá pensara en nosotros. Gracias, de verdad."
+    }
+  ]
+}
