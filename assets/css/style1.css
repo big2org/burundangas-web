@@ -106,11 +106,14 @@ html[data-style="1"] .s-head h2{font-size:clamp(32px,5vw,56px)}
 /* brand strip */
 html[data-style="1"] .brands{background:var(--surface2);padding:48px 0 56px;position:relative}
 html[data-style="1"] .brands .s-head{text-align:center;max-width:640px;margin:0 auto 28px}
-html[data-style="1"] .logo-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 28px;list-style:none;margin:0;padding:0}
-html[data-style="1"] .logo-row li{display:flex;flex-direction:column;align-items:center;gap:8px;background:var(--surface);border-radius:22px;padding:16px 22px 12px;min-width:132px;box-shadow:var(--shadow)}
+html[data-style="1"] .logo-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;justify-items:stretch;gap:18px 16px;list-style:none;margin:0;padding:0}
+html[data-style="1"] .logo-row li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--surface);border-radius:22px;padding:16px 10px 12px;min-width:0;width:100%;box-shadow:var(--shadow)}
 html[data-style="1"] .logo-row img{height:52px;width:auto;max-width:140px;object-fit:contain}
 html[data-style="1"] .logo-row .pack{height:72px}
-html[data-style="1"] .logo-row span{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+html[data-style="1"] .logo-row span{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;text-align:center;line-height:1.25}
+html[data-style="1"][data-theme="dark"] .logo-row li.on-light{background:#F4EDE2}
+html[data-style="1"][data-theme="dark"] .logo-row li.on-light span{color:#3A342C}
+@media (max-width:799px){html[data-style="1"] .logo-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 html[data-style="1"] .brands .fine{text-align:center;max-width:640px;margin:20px auto 0;color:var(--muted);font-size:13px}
 
 /* boxes: colorful wells, products bursting out */
