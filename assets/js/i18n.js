@@ -206,7 +206,7 @@ window.BG_I18N={
 "cta.join": "Join the waitlist",
 "a.navm": "Sections",
 "cta.joinshort": "Waitlist",
-"cta.sendfriend": "SEND TO A FRIEND IN USA!",
+"cta.sendfriend": "SEND TO A FRIEND IN THE USA!",
 
 "pop.close": "Close",
 "pop.h": "¡Qué <em>Xopa</em>!",
