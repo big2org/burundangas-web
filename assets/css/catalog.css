@@ -123,3 +123,4 @@ html[data-theme="dark"] .bgk-add{background:#F3EEE6;color:#141210}
 .press-row .is-type .word{font-weight:900}
 .bgk-box .burst .p{aspect-ratio:1/1!important;object-fit:contain!important;background:#fff!important;border-radius:16px!important;padding:5px;width:24%!important;box-shadow:0 10px 18px rgba(0,0,0,.18)}
 .bgk-box .burst .p3{width:19%!important}
+@media (min-width:961px){header .wordmark{flex:none;margin-right:10px}}
