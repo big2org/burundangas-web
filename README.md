@@ -10,4 +10,5 @@ Static pre-launch site for Burundangas (no build step). Served by Render as a st
   Choices are stored in localStorage (`bg-style-v2`, `bg-theme`, `bg-lang`) and applied as `data-style`, `data-theme`, `lang` on `<html>` by an inline head script. Values from the previous `bg-style` key are migrated (old 1→3, 2→1, 3→2) so returning visitors keep the look they chose.
 - Strings live in `assets/js/i18n.js` (generated); CSS in `assets/css/base.css` (shared + style 3), `style1.css`, `style2.css`.
 - Fonts: Manrope and Unbounded (SIL OFL 1.1, licenses in `assets/fonts/`).
-- On `*.onrender.com` hosts a `noindex,nofollow` robots meta is injected, so previews stay out of search.
+- Style 1 is the default “Panamá Snack Box”: rounded, wavy, with real pantry brands (Maggi, Rimith, Anthony, Café Durán, Café Unido) and pack photos bursting from the boxes. Style 2 is Liquid Glass (warmer, rounder). Style 3 is the classic paper/ink design currently on burundangas.com.
+- On `*.onrender.com` hosts a `noindex,nofollow` robots meta is injected. The preview service also sets `X-Robots-Tag: noindex, nofollow` (see `render.yaml`, preview service only).

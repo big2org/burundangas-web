@@ -1,5 +1,5 @@
 # Render static sites (free). Created via the Render API; this file documents the setup.
-# main -> service 'burundangas' (burundangas.com); redesign -> service 'burundangas-preview' (noindex via JS on *.onrender.com).
+# main -> service 'burundangas' (burundangas.com); redesign -> service 'burundangas-preview' (noindex via meta, JS, and X-Robots-Tag on this service only).
 services:
   - type: web
     runtime: static
@@ -24,3 +24,25 @@ services:
       - path: /assets/img/*
         name: Cache-Control
         value: public, max-age=604800
+
+  # Preview only (branch redesign). Do not copy these robots headers to the production service.
+  - type: web
+    runtime: static
+    name: burundangas-preview
+    repo: https://github.com/big2org/burundangas-web
+    branch: redesign
+    buildCommand: echo "static site, no build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin

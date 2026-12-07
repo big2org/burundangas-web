@@ -261,3 +261,31 @@ html[lang="es"] .seg.lang .seg-thumb{transform:translateX(36px)}
 .maker{font-size:12px;color:var(--muted);font-weight:600}
 header.site .bar{min-width:0}.wordmark{min-width:0;flex-shrink:1;overflow:hidden}
 .skyline,.step-art{display:none}
+
+/* shared fallbacks for brand strip, bursting packs, contents (Style 3 classic) */
+.brands{padding:40px 0}
+.logo-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 24px;list-style:none;margin:0;padding:0}
+.logo-row li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 16px}
+.logo-row img{height:44px;width:auto;max-width:130px;object-fit:contain}
+.logo-row .pack{height:64px}
+.logo-row span{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.brands .fine{text-align:center;max-width:640px;margin:16px auto 0;font-size:13px;color:var(--muted)}
+.card .box-lid{display:block;width:100%;height:auto;object-fit:cover}
+.card .burst{position:absolute;inset:0;pointer-events:none;z-index:1}
+.card .ph{position:relative}
+.card .burst .p{position:absolute;width:26%;height:auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.25))}
+.card .burst .p1{left:3%;bottom:4%;transform:rotate(-10deg)}
+.card .burst .p2{right:3%;bottom:10%;transform:rotate(8deg)}
+.card .burst .p3{left:40%;top:6%;width:20%;transform:rotate(5deg)}
+.contents{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.contents li{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text2)}
+.contents li img{width:28px;height:28px;object-fit:contain}
+.contents .note{font-size:12px;color:var(--muted)}
+.hero-burst{display:none}
+.hero .sticker{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--accent-text)}
+.frozen{position:relative}
+.frozen .burst{display:none}
+
+.card .burst .p4{width:22%;right:26%;top:8%;transform:rotate(-6deg)}
+
+html[data-style="3"] .hero .sticker{display:none}
