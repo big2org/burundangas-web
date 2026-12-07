@@ -209,3 +209,56 @@
   })();
 
 })();
+
+// In-page smooth scroll for "send to a friend" (and same-page hash targets),
+  // offset so the sticky proto bar + header do not cover the section title.
+  (function(){
+    function reduceMotion(){
+      try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){ return false; }
+    }
+    function stickyOffset(){
+      var h = 0;
+      ['.proto-bar', 'header.site'].forEach(function(sel){
+        var el = document.querySelector(sel);
+        if(!el) return;
+        var cs = getComputedStyle(el);
+        if(cs.display === 'none' || cs.visibility === 'hidden') return;
+        h += el.getBoundingClientRect().height;
+      });
+      return Math.round(h + 8);
+    }
+    function syncScrollPad(){
+      document.documentElement.style.scrollPaddingTop = stickyOffset() + 'px';
+    }
+    function scrollToEl(el){
+      var offset = stickyOffset();
+      document.documentElement.style.scrollPaddingTop = offset + 'px';
+      var se = document.scrollingElement || document.documentElement;
+      var y = el.getBoundingClientRect().top + se.scrollTop - offset;
+      se.scrollTo({ top: Math.max(0, y), behavior: reduceMotion() ? 'auto' : 'smooth' });
+    }
+    function targetFromHash(hash){
+      var id = String(hash || '').replace(/^#/, '');
+      return id ? document.getElementById(id) : null;
+    }
+    syncScrollPad();
+    window.addEventListener('resize', syncScrollPad, { passive: true });
+    if(location.hash){
+      var start = targetFromHash(location.hash);
+      if(start) setTimeout(function(){ scrollToEl(start); }, 0);
+    }
+    document.addEventListener('click', function(e){
+      if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest('a.btn.send-friend, a.send-friend');
+      if(!a) return;
+      var href = a.getAttribute('href');
+      if(!href) return;
+      var url;
+      try { url = new URL(href, location.href); } catch(err){ return; }
+      var el = targetFromHash(url.hash);
+      if(!el) return; // section not on this page: let the browser go to home#anchor
+      e.preventDefault();
+      scrollToEl(el);
+      try { history.replaceState(null, '', location.pathname + location.search + url.hash); } catch(err){}
+    });
+  })();
