@@ -51,7 +51,7 @@
   function selectedRate(tt) { var r = null; tt.rates.forEach(function (x) { if (x.id === S.method) r = x; }); return r; }
   function sumHTML(tt) {
     var lines = tt.lines.map(function (l) {
-      return '<div class="bgc-sumline"><div class="bgc-thumb"><img src="' + esc(l.p.img) + '" alt=""><span class="q">' + l.qty + '</span></div><div><b>' + esc(l.p.name) + '</b><small>' + esc(l.p.brand || '') + (l.tier ? ' · ' + esc(t('tierOn', { pct: l.tier.pct, min: l.tier.min })) : '') + '</small></div><b>' + money(l.total) + '</b></div>';
+      return '<div class="bgc-sumline"><div class="bgc-thumb"><img src="' + esc(l.p.img) + '" alt=""><span class="q">' + l.qty + '</span></div><div><b>' + esc(C.pname(l.p)) + '</b><small>' + esc(l.p.brand || '') + (l.tier ? ' · ' + esc(t('tierOn', { pct: l.tier.pct, min: l.tier.min })) : '') + '</small></div><b>' + money(l.total) + '</b></div>';
     }).join('');
     return '<aside class="bgc-card sticky"><button type="button" class="bgc-sumtoggle" data-bgc-sumtoggle aria-expanded="false"><span>' + esc(t('showSum')) + '</span><span>' + money(tt.total) + '</span></button>' +
       '<div class="bgc-sumbody closed" data-sumbody><h2 style="margin-top:0">' + esc(t('summary')) + '</h2>' + lines + '<div style="margin-top:10px;border-top:1.5px solid var(--c-line);padding-top:10px">' + H.shipBar(tt) + H.totalsRows(tt, { full: true }) + '</div>' + '<p class="bgc-fine" style="margin-top:10px">' + esc(H.weightLine(tt)) + '</p>' + H.overweight(tt) + '</div></aside>';
@@ -185,8 +185,10 @@
   if (page === 'checkout') document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('[data-bgc-express]'); if (a && host.contains(a)) { e.stopImmediatePropagation(); e.preventDefault(); expressFill(a.getAttribute('data-bgc-express')); } }, true);
 
   function render() { if (page === 'cart') renderCartPage(); else renderCheckout(); }
+  C.ready().then(function () {
   C.onChange(function () { if (page === 'cart') renderCartPage(); });
   try { new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); } catch (e) { }
   if (page === 'checkout') { var m = /[?&]express=(applepay|gpay|link)/.exec(location.search); if (m && C.totals().lines.length) { expressFill(m[1]); try { history.replaceState(null, '', location.pathname); } catch (e) { } return; } }
   render();
+  });
 })();
