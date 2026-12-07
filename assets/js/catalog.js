@@ -6,8 +6,8 @@
   var SLANG=H.getAttribute('data-voice')==='slang';
   function lang(){return (H.getAttribute('lang')||'en').toLowerCase().indexOf('es')===0?'es':'en'}
   var T={
-    en:{add:'Add to cart',demo:'demo price',inside:'What\u2019s inside',items:'items',couldbe:'Could be\u2026',withx:'with',andx:'and',shuffle:'Another combo',launch:'Launch box',soon:'Coming soon',close:'Close',products:'products',all:'All',source:'Photos & names from',concept:'Concept render',bb:'By Burundangas',imp:'US import check',emerging:'New find',view:'See products',pack12:'Sold by the 12-pack \u00b7 10% off when you buy 6+',est:'est.',pick:'Join the waitlist',brandsNote:'Tap a brand to see its products.',per:'per',cold:'Ships cold',look:'A closer look',photos:'Customer photos',cats:{cookies:'Cookies',crackers:'Crackers',candy:'Candy',nuts:'Nuts & seeds',snacks:'Snacks',drinks:'Drinks',sweets:'Sweets',dairy:'Dairy',meat:'Chorizos',frozen:'Frozen',pantry:'Pantry',sauces:'Hot sauces',coffee:'Coffee','plant-based':'Plant-based',box:'Boxes'}},
-    es:{add:'Agregar al carrito',demo:'precio demo',inside:'Qu\u00e9 trae',items:'productos',couldbe:'Podr\u00eda ser\u2026',withx:'con',andx:'y',shuffle:'Otra combinaci\u00f3n',launch:'Caja de lanzamiento',soon:'Muy pronto',close:'Cerrar',products:'productos',all:'Todo',source:'Fotos y nombres de',concept:'Render de concepto',bb:'By Burundangas',imp:'Revisi\u00f3n de importaci\u00f3n a EE. UU.',emerging:'Nuevo hallazgo',view:'Ver productos',pack12:'Se vende por paquete de 12 \u00b7 10% menos comprando 6+',est:'aprox.',pick:'\u00danete a la lista',brandsNote:'Toca una marca para ver sus productos.',per:'por',cold:'Viaja fr\u00edo',look:'\u00c9chale un ojo',photos:'Fotos de clientes',cats:{cookies:'Galletas',crackers:'Galletas saladas',candy:'Caramelos',nuts:'Semillas',snacks:'Snacks',drinks:'Bebidas',sweets:'Dulces',dairy:'L\u00e1cteos',meat:'Chorizos',frozen:'Congelados',pantry:'Despensa',sauces:'Picantes',coffee:'Caf\u00e9','plant-based':'A base de plantas',box:'Cajas'}}
+    en:{add:'Add to cart',demo:'demo price',inside:'What\u2019s inside',items:'items',couldbe:'Could be\u2026',withx:'with',andx:'and',shuffle:'Another combo',launch:'Launch box',soon:'Coming soon',close:'Close',products:'products',all:'All',concept:'Concept render',bb:'By Burundangas',imp:'US import check',emerging:'New find',view:'See products',pack12:'Sold by the 12-pack \u00b7 10% off when you buy 6+',est:'est.',pick:'Join the waitlist',brandsNote:'Tap a brand to see its products.',per:'per',cold:'Ships cold',look:'A closer look',photos:'Customer photos',cats:{cookies:'Cookies',crackers:'Crackers',candy:'Candy',nuts:'Nuts & seeds',snacks:'Snacks',drinks:'Drinks',sweets:'Sweets',dairy:'Dairy',meat:'Chorizos',frozen:'Frozen',pantry:'Pantry',sauces:'Hot sauces',coffee:'Coffee','plant-based':'Plant-based',box:'Boxes'}},
+    es:{add:'Agregar al carrito',demo:'precio demo',inside:'Qu\u00e9 trae',items:'productos',couldbe:'Podr\u00eda ser\u2026',withx:'con',andx:'y',shuffle:'Otra combinaci\u00f3n',launch:'Caja de lanzamiento',soon:'Muy pronto',close:'Cerrar',products:'productos',all:'Todo',concept:'Render de concepto',bb:'By Burundangas',imp:'Revisi\u00f3n de importaci\u00f3n a EE. UU.',emerging:'Nuevo hallazgo',view:'Ver productos',pack12:'Se vende por paquete de 12 \u00b7 10% menos comprando 6+',est:'aprox.',pick:'\u00danete a la lista',brandsNote:'Toca una marca para ver sus productos.',per:'por',cold:'Viaja fr\u00edo',look:'\u00c9chale un ojo',photos:'Fotos de clientes',cats:{cookies:'Galletas',crackers:'Galletas saladas',candy:'Caramelos',nuts:'Semillas',snacks:'Snacks',drinks:'Bebidas',sweets:'Dulces',dairy:'L\u00e1cteos',meat:'Chorizos',frozen:'Congelados',pantry:'Despensa',sauces:'Picantes',coffee:'Caf\u00e9','plant-based':'A base de plantas',box:'Cajas'}}
   };
   if(SLANG){T.es.add='Pa\u2019l carrito';T.es.shuffle='\u00a1Otra mi fren!';T.es.couldbe='Puede que te salga\u2026';T.es.emerging='Nuevito';T.es.brandsNote='Dale a una marca y mira lo que trae.';T.es.look='\u00c9chale un ojo';}
   function t(k){return T[lang()][k]}
@@ -21,21 +21,32 @@
       es:['Caja Dulcesito','Para el diente dulce, estilo Panam\u00e1.','Cocadas, manjar blanco, galletas Mar\u00eda, chocolate de finca y caf\u00e9 con leche.'],
       sl:['Caja Dulcesito','Pa\u2019 los golosos, \u00a1ayala vida!','Cocadas, manjar blanco, galletas Mar\u00eda, chocolatito de Bocas y cafecito con leche.']},
     {id:'box-saladito',k:'salado',cat:'savory',no:'02',st:'launch',ribbon:'#F07C1E',items:['anthony-platanitos-verdes','anthony-yuquitas','trop-limon','pascual-chicharron-picante','pascual-mani-japones','pascual-patacones-original'],
-      en:['Saladito Box','Salty, crunchy, gone in minutes.','Platanitos, yuquitas, patacones, chicharr\u00f3n and man\u00ed japon\u00e9s.'],
-      es:['Caja Saladito','Salado, crujiente, se acaba en minutos.','Platanitos, yuquitas, patacones, chicharr\u00f3n y man\u00ed japon\u00e9s.'],
-      sl:['Caja Saladito','Crujiente y se acaba en dos patadas.','Platanitos, yuquitas, patacones, chicharr\u00f3n y man\u00ed japon\u00e9s pa\u2019 picar.']},
+      en:['Sala\u00edto Box','Salty, crunchy, gone in minutes.','Platanitos, yuquitas, patacones, chicharr\u00f3n and man\u00ed japon\u00e9s.'],
+      es:['Caja Sala\u00edto','Salado, crujiente, se acaba en minutos.','Platanitos, yuquitas, patacones, chicharr\u00f3n y man\u00ed japon\u00e9s.'],
+      sl:['Caja Sala\u00edto','Crujiente y se acaba en dos patadas.','Platanitos, yuquitas, patacones, chicharr\u00f3n y man\u00ed japon\u00e9s pa\u2019 picar.']},
     {id:'box-a-lo-loco',k:'loco',cat:'spicy',no:'03',st:'launch',ribbon:'#14A3A0',loco:[['delidas-habanero','anthony-mafa','tio-pretty-5'],['tio-afro-5','trop-picante','pascual-mani-chile-limon'],['delidas-verde','maggi-recao','pascual-chicharron-limon-y-pimienta'],['delidas-rojo-pulpa','pascual-papas-artesanal-limon','hermin-cocada-colores'],['bb-chorizo-tableno','delidas-agridulce','pascual-saltines-cocktail']],
       en:['\u201cA-Lo-Loco\u201d Box','Open it a-lo-loco. Hold on tight.','A surprise every time: no two boxes are the same.'],
       es:['Caja \u201cA lo loco\u201d','\u00c1brela a lo loco. Ag\u00e1rrate.','Sorpresa cada vez: ninguna caja sale igual.'],
       sl:['Caja \u201cA lo loco\u201d','\u00c1brela a lo loco y ag\u00e1rrate, loco.','Cada caja es una vaina distinta. Ni nosotros sabemos.']},
-    {id:'box-buenos-dias',k:'buenos',cat:'coffee',no:'04',st:'soon',ribbon:'#6A4BA0',items:['duran-legado','unido-house','rogusta-molido','mayamei-5','pascual-galletas-de-mantequilla'],
-      en:['Buenos D\u00edas Box','Wake up in Panam\u00e1.','Three Panamanian coffees, drinking chocolate and butter cookies.'],
-      es:['Caja Buenos D\u00edas','Despierta en Panam\u00e1.','Tres caf\u00e9s paname\u00f1os, chocolate para taza y galletas de mantequilla.'],
-      sl:['Caja Buenos D\u00edas','Pa\u2019 levantarse como en Panam\u00e1.','Tres cafecitos de aqu\u00ed, chocolate de taza y galletitas de mantequilla.']},
-    {id:'box-fogon',k:'fogon',cat:'comfort',no:'05',st:'soon',ribbon:'#1A1A1A',cold:true,items:['bb-chorizo-tableno','bb-bollo-rebanadas','rimith-torrejitas-maiz','rimith-empanada-queso-asar','rimith-chorizo-culantro','rimith-tamales-pollo'],
-      en:['Fog\u00f3n Box','Sunday breakfast, air-fryer ready.','Chorizo table\u00f1o, sliced bollo, torrejitas, cheese empanadas, culantro chorizo and tamales.'],
-      es:['Caja Fog\u00f3n','Desayuno de domingo, listo pa\u2019 la AirFryer.','Chorizo table\u00f1o, bollo en rebanadas, torrejitas, empanadas de queso, chorizo con culantro y tamales.'],
-      sl:['Caja Fog\u00f3n','El desayuno de la abuela, en AirFryer.','Chorizo table\u00f1o, bollo en rebanadas, torrejitas, empanadas de queso, chorizo con culantro y tamalitos.']}
+    {id:'box-buenos-dias',k:'buenos',cat:'coffee',no:'04',st:'soon',ribbon:'#6A4BA0',cold:true,items:['duran-legado','unido-house','mayamei-5','rimith-hojaldres','rimith-carimanolas','rimith-salchicha-guisada'],
+      en:['Buenos D\u00edas Box','Wake up in Panam\u00e1.','Coffee, drinking chocolate, hojaldra, carima\u00f1ola and stewed salchichitas with culantro.'],
+      es:['Caja Buenos D\u00edas','Despierta en Panam\u00e1.','Caf\u00e9, chocolate de taza, hojaldra, carima\u00f1ola y salchichitas guisadas con culantro.'],
+      sl:['Caja Buenos D\u00edas','Pa\u2019 levantarse como en Panam\u00e1.','Cafecito, chocolate de taza, hojaldra, carima\u00f1ola y salchichitas guisadas con culantro.']},
+    {id:'box-fogon',k:'fogon',cat:'comfort',no:'05',st:'soon',ribbon:'#1A1A1A',cold:true,items:['rimith-hojaldres','rimith-carimanolas','rimith-tortillas-tipica','rimith-tortillas-prefritas','rimith-patacones-prefritos','rimith-empanada-queso-asar'],
+      en:['Fritanga Box','The street-stall fry-up, freezer-ready.','Hojaldras, carima\u00f1olas, corn tortillas, pre-fried tortillas, patacones and cheese empanadas.'],
+      es:['Caja Fritanga','La fritanga de la esquina, lista pa\u2019 la freidora.','Hojaldras, carima\u00f1olas, tortillas de ma\u00edz, tortillas prefritas, patacones y empanadas de queso.'],
+      sl:['Caja Fritanga','La fritanga de la esquina, lista pa\u2019 la freidora.','Hojaldras, carima\u00f1olas, tortillas de ma\u00edz, tortillas prefritas, patacones y empanadas de queso.']}
+  ];
+
+  var GIFT=[
+    {id:'box-birthday',k:'bday',cat:'gift',no:'G1',st:'launch',ribbon:'#E23B70',illus:'kraft-box-birthday.svg',items:['hermin-cocada-colores','pascual-osito-bum-surtido','pascual-pin-pon-surtidos','pascual-sandwich-fiesta','mayamei-1','pascual-choco-chips'],
+      en:['Birthday Gift Box','A party in a kraft box.','Colorful cocadas, Osito Bum, Pin Pop, Sandwich Fiesta, farm-to-bar chocolate and Choco Chips.'],
+      es:['Caja de Cumplea\u00f1os','Una fiesta en caja kraft.','Cocadas de colores, Osito Bum, Pin Pop, Sandwich Fiesta, chocolate de finca y Choco Chips.'],
+      sl:['Caja de Cumplea\u00f1os','Una fiestita en caja kraft.','Cocadas de colores, Osito Bum, Pin Pop, Sandwich Fiesta, chocolate de finca y Choco Chips.']},
+    {id:'box-christmas',k:'xmas',cat:'gift',no:'G2',st:'launch',ribbon:'#C41E3A',illus:'kraft-box-christmas.svg',items:['pascual-galleta-de-leche-navidad','pascual-galletas-de-jengibre','hermin-cocada-morena','mayamei-5','duran-con-leche','hermin-manjar'],
+      en:['Christmas Gift Box','Panam\u00e1 under the tree.','Navidad milk cookies, ginger cookies, brown-sugar cocadas, drinking chocolate, caf\u00e9 con leche and manjar blanco.'],
+      es:['Caja de Navidad','Un pedacito de Panam\u00e1 bajo el \u00e1rbol.','Galletas de leche Navidad, galletas de jengibre, cocadas morenas, chocolate de taza, caf\u00e9 con leche y manjar blanco.'],
+      sl:['Caja de Navidad','Un pedacito de Panam\u00e1 bajo el arbolito.','Galletas de leche Navidad, galletas de jengibre, cocadas morenas, chocolate de taza, cafecito con leche y manjar blanco.']}
   ];
   function bcopy(b){return SLANG&&lang()==='es'?b.sl:b[lang()]}
   function pimg(p,badges){
@@ -62,7 +73,6 @@
       (p.importFlag?'<span class="bgk-imp" title="'+esc(p.importFlag)+'">\u26a0 '+esc(t('imp'))+'</span>':'')+
       '<div class="bgk-buy"><span class="bgk-price">'+money(p.price)+' <small>'+esc(t('demo'))+'</small></span>'+
       '<button type="button" class="bgk-add" data-product-id="'+esc(p.id)+'" data-add-to-cart>'+esc(t('add'))+'</button></div>'+
-      (opt.src&&p.sourceUrl?'<a class="bgk-src" href="'+esc(p.sourceUrl)+'" target="_blank" rel="noopener">'+esc(p.source)+'</a>':'')+
       '</div></article>';
   }
   /* ---------- brands strip ---------- */
@@ -93,7 +103,7 @@
     var chips=cats.length>1?'<div class="bgk-chips" role="group"><button type="button" data-chip="all" aria-pressed="true">'+esc(t('all'))+' ('+ps.length+')</button>'+cats.map(function(c){return '<button type="button" data-chip="'+esc(c)+'" aria-pressed="false">'+esc(T[lang()].cats[c]||c)+' ('+ps.filter(function(p){return p.category===c}).length+')</button>'}).join('')+'</div>':'';
     var logo=b.logo_dark?'<img class="lg-l" src="'+esc(b.logo)+'" alt=""><img class="lg-d" src="'+esc(b.logo_dark)+'" alt="">':'<img src="'+esc(b.logo)+'" alt="">';
     modal.querySelector('.bgk-x').setAttribute('aria-label',t('close'));
-    modal.querySelector('.bgk-mbody').innerHTML='<header class="bgk-mh'+(id==='by-burundangas'?' is-bb':'')+'"><div class="bgk-mlogo">'+logo+'</div><div><span class="kick">'+esc(b.origin)+'</span><h3 id="bgk-mh">'+esc(b.name)+'</h3><p>'+esc(lang()==='es'?b.blurb_es:b.blurb_en)+'</p>'+(id==='pascual'?'<p class="bgk-tier">'+esc(t('pack12'))+'</p>':'')+(b.source?'<a class="bgk-src" href="'+esc(b.source)+'" target="_blank" rel="noopener">'+esc(t('source'))+' '+esc(b.source.replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,''))+'</a>':'')+'</div></header>'+chips+'<div class="bgk-pgrid">'+ps.map(function(p){return pcard(p,{src:true})}).join('')+'</div>';
+    modal.querySelector('.bgk-mbody').innerHTML='<header class="bgk-mh'+(id==='by-burundangas'?' is-bb':'')+'"><div class="bgk-mlogo">'+logo+'</div><div><span class="kick">'+esc(b.origin)+'</span><h3 id="bgk-mh">'+esc(b.name)+'</h3><p>'+esc(lang()==='es'?b.blurb_es:b.blurb_en)+'</p>'+(id==='pascual'?'<p class="bgk-tier">'+esc(t('pack12'))+'</p>':'')+'</div></header>'+chips+'<div class="bgk-pgrid">'+ps.map(function(p){return pcard(p,{src:true})}).join('')+'</div>';
     modal.hidden=false;D.body.classList.add('bgk-lock');
     requestAnimationFrame(function(){modal.classList.add('is-open');modal.querySelector('.bgk-dialog').focus();modal.querySelector('.bgk-dialog').scrollTop=0;});
     if(push!==false){try{history.replaceState(null,'','#brand-'+id)}catch(e){}}
@@ -112,7 +122,7 @@
         var burst=(b.items||b.loco[0]).slice(0,3).map(function(id,i){var q=PRODUCTS[id];return q?'<img class="p p'+(i+1)+'" src="'+esc(q.image)+'" alt="">':''}).join('');
         return '<article class="card bgk-box c-'+b.k+(b.st==='soon'?' is-soon':'')+'" data-cat="'+b.cat+'" data-box="'+b.id+'" data-combo="0" style="--ribbon:'+b.ribbon+'">'+
           '<div class="ph bgk-bph"><span class="badge'+(b.st==='soon'?' b-soon':'')+'">'+esc(t(b.st==='soon'?'soon':'launch'))+'</span>'+(b.cold?'<span class="bgk-cold">\u2744 '+esc(t('cold'))+'</span>':'')+
-          '<img class="kraft-box" src="/assets/img/illus/'+(ix%2===0?'kraft-box-flag':'kraft-box')+'.svg?v=15" alt="'+esc(c[0])+'" width="280" height="236" loading="lazy"><div class="burst" aria-hidden="true">'+burst+'</div><span class="bgk-ribbon">No. '+b.no+'</span></div>'+
+          '<img class="kraft-box" src="/assets/img/illus/'+(b.illus||((ix%2===0?'kraft-box-flag':'kraft-box')+'.svg'))+'?v=16" alt="'+esc(c[0])+'" width="280" height="236" loading="lazy"><div class="burst" aria-hidden="true">'+burst+'</div><span class="bgk-ribbon">No. '+b.no+'</span></div>'+
           '<div class="body"><span class="maker">Burundangas \u00b7 '+esc(T[lang()].cats.box)+'</span><h3>'+esc(c[0])+'</h3><div class="tag">'+esc(c[1])+'</div><p>'+esc(c[2])+'</p>'+
           (b.loco?combo(b.loco[0])+'<button type="button" class="bgk-shuffle" data-shuffle>\u21bb '+esc(t('shuffle'))+'</button>':'<p class="bgk-ih">'+esc(t('inside'))+' \u00b7 '+b.items.length+' '+esc(t('items'))+'</p>'+thumbs(b.items))+
           '<div class="bgk-buy"><span class="bgk-price">'+money(p.price)+' <small>'+esc(t('demo'))+'</small></span><button type="button" class="bgk-add" data-product-id="'+b.id+'" data-add-to-cart>'+esc(t('add'))+'</button></div>'+
@@ -122,7 +132,7 @@
   /* ---------- windows ---------- */
   var WIN={
     chela:{ids:['chela-canasta','chela-doble-crema','chela-mozzarella','chela-bocconcini','chela-griego','chela-yogurt-chicheme','rimith-chicheme','ladona-chicheme','molino-chicheme','jagasa-chicheme','jonel-agua-pipa','myway-agua-pipa-lata','myway-agua-coco-pulpa','myway-agua-coco-1l'],box:'box-chela-chicheme'},
-    cocina:{ids:['bb-chorizo-tableno','bb-bollo-rebanadas','bb-pesada-nance-cups','rimith-empanada-queso-asar','rimith-empanada-queso-blanco','rimith-torrejitas-maiz','rimith-torrejitas-queso','rimith-bollo-mantequilla','melo-bollo','rimith-chorizo-culantro','sambu-chorizo-criollo-4c','porcofino-mediterraneo','rimith-pesada-nance','hermin-manjar','rimith-manjar','hermin-cocada-colores','interior-cocada','talos-codorniz-vinagre','delidas-habanero']}
+    cocina:{ids:['rimith-hojaldres','rimith-carimanolas','rimith-tortillas-tipica','rimith-tortillas-prefritas','rimith-patacones-prefritos','rimith-salchicha-guisada','bb-chorizo-tableno','bb-bollo-rebanadas','bb-pesada-nance-cups','rimith-empanada-queso-asar','rimith-empanada-queso-blanco','rimith-torrejitas-maiz','rimith-torrejitas-queso','rimith-bollo-mantequilla','melo-bollo','rimith-chorizo-culantro','sambu-chorizo-criollo-4c','porcofino-mediterraneo','rimith-pesada-nance','hermin-manjar','rimith-manjar','hermin-cocada-colores','interior-cocada','talos-codorniz-vinagre','delidas-habanero']}
   };
   function renderWindows(){
     D.querySelectorAll('[data-bg-window]').forEach(function(w){var k=w.getAttribute('data-bg-window'),cfg=WIN[k];if(!cfg)return;
@@ -131,10 +141,21 @@
       var g=w.querySelector('[data-bg-wgrid]');if(g)g.innerHTML=cfg.ids.map(function(id){return PRODUCTS[id]?pcard(PRODUCTS[id]):''}).join('');
     });
   }
-  function renderAll(){if(!DATA)return;renderBrands();renderBoxes();renderWindows();
+  function renderGifts(){
+    D.querySelectorAll('[data-bg-gifts]').forEach(function(g){
+      g.innerHTML=GIFT.map(function(b,ix){var c=bcopy(b),p=PRODUCTS[b.id]||{price:0,weightOz:0};
+        var burst=(b.items||[]).slice(0,3).map(function(id,i){var q=PRODUCTS[id];return q?'<img class="p p'+(i+1)+'" src="'+esc(q.image)+'" alt="">':''}).join('');
+        return '<article class="card bgk-box c-'+b.k+(b.st==='soon'?' is-soon':'')+'" data-cat="'+b.cat+'" data-box="'+b.id+'" style="--ribbon:'+b.ribbon+'">'+          '<div class="ph bgk-bph"><span class="badge">'+esc(t(b.st==='soon'?'soon':'launch'))+'</span>'+
+          '<img class="kraft-box" src="/assets/img/illus/'+(b.illus||'kraft-box-flag.svg')+'?v=16" alt="'+esc(c[0])+'" width="280" height="236" loading="lazy"><div class="burst" aria-hidden="true">'+burst+'</div><span class="bgk-ribbon">'+esc(b.no)+'</span></div>'+
+          '<div class="body"><span class="maker">Burundangas \u00b7 '+esc(T[lang()].cats.box)+'</span><h3>'+esc(c[0])+'</h3><div class="tag">'+esc(c[1])+'</div><p>'+esc(c[2])+'</p>'+
+          '<p class="bgk-ih">'+esc(t('inside'))+' \u00b7 '+b.items.length+' '+esc(t('items'))+'</p>'+thumbs(b.items)+
+          '<div class="bgk-buy"><span class="bgk-price">'+money(p.price)+' <small>'+esc(t('demo'))+'</small></span><button type="button" class="bgk-add" data-product-id="'+b.id+'" data-add-to-cart>'+esc(t('add'))+'</button></div></div></article>';}).join('');
+    });
+  }
+  function renderAll(){if(!DATA)return;renderBrands();renderBoxes();renderGifts();renderWindows();
     D.querySelectorAll('[data-bg-shipbar]').forEach(function(n){n.textContent=DATA.freeShippingText[lang()]});
     D.dispatchEvent(new CustomEvent('bg:catalog-render',{detail:{scope:'page'}}));}
-  var ready=fetch('/assets/data/products.json?v=18',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
+  var ready=fetch('/assets/data/products.json?v=20',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
     DATA=d;d.products.forEach(function(p){PRODUCTS[p.id]=p});d.brands.forEach(function(b){BRANDS[b.id]=b});
     window.BG_CATALOG=d;
     /* cart.js bridge: BG_PRODUCTS (array) in the field names cart.js reads */

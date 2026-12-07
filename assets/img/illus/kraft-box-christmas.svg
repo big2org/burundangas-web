@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 236" fill="none" role="img" aria-label="Burundangas christmas gift box">
+  <defs>
+    <pattern id="mola-christmas" patternUnits="userSpaceOnUse" width="64" height="28">
+      <rect width="64" height="28" fill="#1A1A1A"/>
+      <path d="M0 22 16 6 32 22 48 6 64 22" fill="none" stroke="#D7262E" stroke-width="5"/>
+      <path d="M0 22 16 6 32 22 48 6 64 22" fill="none" stroke="#F6C343" stroke-width="1.6"/>
+      <path d="M0 9 8 1 16 9 24 1 32 9 40 1 48 9 56 1 64 9" fill="none" stroke="#14A3A0" stroke-width="2"/>
+      <path d="M0 27 8 19 16 27 24 19 32 27 40 19 48 27 56 19 64 27" fill="none" stroke="#F07C1E" stroke-width="2"/>
+    </pattern>
+    <filter id="paper-christmas" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.40  0 0 0 0 0.22  0 0 0 0.18 0" result="g"/>
+      <feComposite in="g" in2="SourceAlpha" operator="in" result="gt"/>
+      <feBlend in="SourceGraphic" in2="gt" mode="multiply"/>
+    </filter>
+    <path id="b-letter-christmas" fill-rule="evenodd" d="M22 10 H46 C66 10 76 18.5 76 32 C76 41.5 70 47.5 58 50.5 C72 53 82 61.5 82 76 C82 93.5 69 106 46 106 H22 Z M36 24 H45 C54 24 58 27.5 58 32.5 C58 37.5 53.5 42 45 42 H36 Z M36 62 H47 C59 62 66 68.5 66 77 C66 86.5 59 92 47 92 H36 Z"/>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="148" cy="222" rx="108" ry="9" fill="#3A2712" opacity=".18"/>
+
+  <!-- right side -->
+  <path d="M206 80 L244 48 L244 176 L206 208 Z" fill="#A7844E" stroke="#6E4E2C" stroke-width="1.1" stroke-linejoin="round" filter="url(#paper-christmas)"/>
+  <!-- lid (closed, receding) -->
+  <path d="M26 80 L206 80 L244 48 L64 48 Z" fill="#D4B67C" stroke="#6E4E2C" stroke-width="1.1" stroke-linejoin="round" filter="url(#paper-christmas)"/>
+  <!-- front -->
+  <path d="M26 80 L206 80 L206 208 L26 208 Z" fill="#C6A56C" stroke="#6E4E2C" stroke-width="1.1" stroke-linejoin="round" filter="url(#paper-christmas)"/>
+
+  <!-- mola zigzag band: across the lid seam, wrapping onto the side (parallelogram) -->
+  <path d="M26 80 H206 V102 H26 Z" fill="url(#mola-christmas)"/>
+  <g transform="translate(206,80) skewY(-40.365)">
+    <rect width="38" height="22" fill="url(#mola-christmas)"/>
+  </g>
+
+  <!-- bold mola B (lighter on kraft) -->
+  <g transform="translate(78,106.5) scale(0.79)" fill="none" opacity=".86" aria-hidden="true">
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#2A2118" stroke-width="32" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#C8383A" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#2A2118" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#E9B949" stroke-width="18.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#2A2118" stroke-width="14.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#2E9A93" stroke-width="10.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#2A2118" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M30 14 V106 M30 14 H51 C67 14 74 23 74 34 C74 46 65 56 51 56 H30 M30 56 H55 C73 56 82 67 82 80 C82 96 70 106 54 106 H30" stroke="#E57C2C" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <!-- stamped tagline on the side -->
+  <g transform="translate(225,150) skewY(-40.365) rotate(-90)" fill="#5A3E1F" opacity=".55" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="9.5" letter-spacing="1"><text x="0" y="0" text-anchor="middle">PANAMÁ</text></g>
+  <!-- STICKERS-START -->
+  <!-- packing tape: down the lid seam and over the mola band -->
+  <g opacity=".62">
+    <path d="M109 80 L125 80 L163 48 L147 48 Z" fill="#E9D7A6"/>
+    <path d="M109 80 H125 V97 L122 95.5 L119 97.5 L116 95.6 L113 97.4 L109 96 Z" fill="#E9D7A6"/>
+  </g>
+  <path d="M112 80 L150 48" stroke="#FFF7E0" stroke-width="1.6" opacity=".55"/>
+  <path d="M109 80 L147 48 M125 80 L163 48" stroke="#8C6A3A" stroke-width=".5" opacity=".45"/>
+
+  <!-- shipping label with barcode -->
+  <g transform="translate(161,152) rotate(4) scale(.88)">
+    <rect x="1.2" y="1.6" width="48" height="44" rx="2.5" fill="#3A2712" opacity=".18"/>
+    <rect width="48" height="44" rx="2.5" fill="#FFFDF7" stroke="#2A2118" stroke-width=".8"/>
+    <rect x="0" y="0" width="48" height="9" rx="2.5" fill="#C8383A"/><rect x="0" y="5" width="48" height="4" fill="#C8383A"/>
+    <text x="4" y="6.9" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="5.6" fill="#fff" letter-spacing=".4">PRIORITY</text>
+    <rect x="37.5" y="1.6" width="8" height="5.8" rx="1" fill="#fff"/><text x="41.5" y="6" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="4.6" fill="#C8383A">P</text>
+    <g fill="#2A2118" font-family="Arial,sans-serif" font-size="3.1"><text x="4" y="14">SHIP TO:</text><text x="4" y="18.4" font-weight="700">CHICAGO · LA · NY · FL</text><text x="4" y="22.4" opacity=".7">FROM: PANAMÁ, PA</text></g>
+    <rect x="4" y="24.5" width="40" height=".5" fill="#2A2118" opacity=".5"/>
+    <g transform="translate(7,27)" fill="#141210"><rect x="0.0" y="0" width="0.9" height="9"/><rect x="1.4" y="0" width="1.3" height="9"/><rect x="3.7" y="0" width="0.6" height="9"/><rect x="4.8" y="0" width="0.6" height="9"/><rect x="6.1" y="0" width="0.6" height="9"/><rect x="7.7" y="0" width="0.6" height="9"/><rect x="8.8" y="0" width="0.6" height="9"/><rect x="10.1" y="0" width="1.3" height="9"/><rect x="11.9" y="0" width="0.6" height="9"/><rect x="13.0" y="0" width="1.3" height="9"/><rect x="14.8" y="0" width="0.6" height="9"/><rect x="15.9" y="0" width="0.6" height="9"/><rect x="17.5" y="0" width="1.3" height="9"/><rect x="19.3" y="0" width="0.6" height="9"/><rect x="20.4" y="0" width="0.6" height="9"/><rect x="21.7" y="0" width="1.3" height="9"/><rect x="23.5" y="0" width="0.6" height="9"/><rect x="25.1" y="0" width="0.9" height="9"/><rect x="27.0" y="0" width="0.6" height="9"/><rect x="28.1" y="0" width="0.6" height="9"/><rect x="29.4" y="0" width="0.6" height="9"/><rect x="31.0" y="0" width="0.6" height="9"/><rect x="32.6" y="0" width="0.6" height="9"/></g>
+    <text x="24" y="41.6" text-anchor="middle" font-family="Courier New,monospace" font-size="3.1" fill="#2A2118" letter-spacing=".5">9400 507 2026 0040</text>
+  </g>
+
+  <!-- Panama flag sticker (corner) -->
+  <g transform="translate(176,108) rotate(9)">
+    <rect x=".8" y="1.2" width="24" height="16" rx="2.4" fill="#3A2712" opacity=".2"/>
+    <rect width="24" height="16" rx="2.4" fill="#fff" stroke="#fff" stroke-width="2.2"/>
+    <rect x="12" y="0" width="12" height="8" fill="#D21034"/><rect x="0" y="8" width="12" height="8" fill="#005293"/>
+    <path d="M6 1.6 L6.95 4.5 H10 L7.55 6.3 L8.5 9.2 L6 7.4 L3.5 9.2 L4.45 6.3 L2 4.5 H5.05 Z" transform="translate(0,-.9) scale(.86) translate(1,0)" fill="#005293"/>
+    <path d="M18 9.6 L18.95 12.5 H22 L19.55 14.3 L20.5 17.2 L18 15.4 L15.5 17.2 L16.45 14.3 L14 12.5 H17.05 Z" transform="translate(2.5,1.4) scale(.86)" fill="#D21034"/>
+    <rect width="24" height="16" rx="2.4" fill="none" stroke="#2A2118" stroke-width=".5" opacity=".5"/>
+  </g>
+  <!-- STICKERS-END -->
+
+  <!-- Christmas ribbon, bow, holly, snowflakes -->
+  <path d="M108 80 H128 V208 H108 Z" fill="#C41E3A"/>
+  <path d="M114 80 H122 V208 H114 Z" fill="#F6C343"/>
+  <path d="M108 80 L128 80 L164 50 L144 50 Z" fill="#A3132C"/>
+  <path d="M114 80 L122 80 L158 50 L150 50 Z" fill="#F6C343"/>
+  <g transform="translate(118,70)">
+    <path d="M-2 6 C-28 -8 -34 18 -8 16 Z" fill="#8E1024"/>
+    <path d="M2 6 C28 -8 34 18 8 16 Z" fill="#C41E3A"/>
+    <path d="M-1 6 C-22 -2 -26 14 -6 14 Z" fill="#F6C343" opacity=".35"/>
+    <path d="M1 6 C22 -2 26 14 6 14 Z" fill="#F6C343" opacity=".28"/>
+    <path d="M-3 8 L-14 34 L-3 26 L0 40 L3 26 L14 34 L3 8 Z" fill="#C41E3A"/>
+    <path d="M-1 8 L0 28 L1 8 Z" fill="#F6C343"/>
+    <ellipse cx="0" cy="6" rx="8" ry="6.5" fill="#1F7A3A" stroke="#145528" stroke-width=".8"/>
+    <ellipse cx="0" cy="6" rx="4" ry="3.2" fill="#F6C343"/>
+  </g>
+  <g transform="translate(48,186) rotate(-18)">
+    <ellipse cx="-8" cy="0" rx="11" ry="5" fill="#1F7A3A" transform="rotate(-32)"/>
+    <ellipse cx="8" cy="0" rx="11" ry="5" fill="#196332" transform="rotate(32)"/>
+    <ellipse cx="0" cy="-7" rx="9" ry="4.4" fill="#228B3B" transform="rotate(4)"/>
+    <circle cx="-2" cy="3" r="2.3" fill="#C41E3A"/>
+    <circle cx="3" cy="2.2" r="2.1" fill="#C41E3A"/>
+    <circle cx="0.5" cy="6" r="2" fill="#A3132C"/>
+  </g>
+  <g fill="#FFFDF7" stroke="#C9E8FF" stroke-width=".4" opacity=".95" aria-hidden="true">
+    <g transform="translate(30,48)"><path d="M0-7V7M-6-3.5 6 3.5M-6 3.5 6-3.5" stroke="#E8F4FF" stroke-width="1.2" fill="none"/><circle r="1.2" fill="#fff"/></g>
+    <g transform="translate(252,58) scale(.75)"><path d="M0-7V7M-6-3.5 6 3.5M-6 3.5 6-3.5" stroke="#E8F4FF" stroke-width="1.2" fill="none"/><circle r="1.2" fill="#fff"/></g>
+    <g transform="translate(246,150) scale(.6)"><path d="M0-7V7M-6-3.5 6 3.5M-6 3.5 6-3.5" stroke="#E8F4FF" stroke-width="1.2" fill="none"/></g>
+    <g transform="translate(36,150) scale(.55)"><path d="M0-7V7M-6-3.5 6 3.5M-6 3.5 6-3.5" stroke="#E8F4FF" stroke-width="1.2" fill="none"/></g>
+  </g>
+  <g transform="translate(236,100) rotate(12)">
+    <path d="M0-9 L2.2-2.8 9-2.2 3.6 2.2 5.4 9 0 5.4 -5.4 9 -3.6 2.2 -9-2.2 -2.2-2.8 Z" fill="#F6C343" stroke="#C41E3A" stroke-width=".6"/>
+  </g>
+</svg>
+

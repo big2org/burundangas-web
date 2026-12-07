@@ -165,3 +165,35 @@ html[data-theme="dark"] .bgc-sfld input{background:#2a2724;border-color:#3a3632;
 .bgc-icon-sub{width:36px;height:36px}.bgc-icon-sub svg{width:18px;height:18px}
 @media (max-width:959px){header.site .bgc-icon-main{display:none}}
 @media (min-width:960px){.bgc-icon-sub{display:none}}
+
+/* Demo payment method tiles (no logos; typographic tiles only) */
+.bgc-payform{margin:0}
+.bgc-paygroups{display:grid;gap:18px}
+.bgc-paygroup{border:0;margin:0;padding:0;min-width:0}
+.bgc-paygroup legend{font:800 11px/1.2 var(--c-font,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--c-muted,#6A645C);margin:0 0 8px;padding:0}
+.bgc-paytiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.bgc-paytile{position:relative;display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 12px;border:2px solid var(--c-line,#D3CABB);border-radius:12px;background:var(--c-bg,#fff);cursor:pointer;text-align:center}
+.bgc-paytile input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.bgc-payname{font:800 14px/1.15 var(--c-disp,inherit);letter-spacing:-.02em;pointer-events:none}
+.bgc-paytile.is-on,.bgc-paytile:has(input:checked){border-color:#14A3A0;box-shadow:0 0 0 3px rgba(20,163,160,.2);background:#F3FBFA}
+.bgc-paytile:focus-within{outline:2px solid #141210;outline-offset:2px}
+.bgc-paydemo{margin:16px 0 0;padding:10px 12px;border-radius:10px;background:#FFF4CC;color:#1C1B1A;font:700 13px/1.4 var(--c-font,inherit)}
+.bgc-payname.pay-link{color:#635BFF}
+.bgc-payname.pay-zelle{color:#6D1ED4}
+.bgc-payname.pay-cashapp{color:#00A818}
+.bgc-payname.pay-venmo{color:#008CFF}
+.bgc-payname.pay-yappy{color:#0B7A3B}
+.bgc-payname.pay-clave{color:#B42318}
+.bgc-payname.pay-kuara{color:#0E6E75}
+.bgc-payname.pay-ach-pa{color:#1B365D}
+@media (max-width:560px){.bgc-paytiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Gift shipping (demo — data stays in the browser) */
+.bgc-gift h2{margin:0 0 10px}
+.bgc-gift-toggle{font-weight:800}
+.bgc-gift .gift-demo{margin:6px 0 14px}
+.bgc-gift textarea{width:100%;min-height:84px;resize:vertical;border:1.5px solid var(--c-line,#D3CABB);border-radius:10px;padding:10px 12px;font:inherit}
+.bgc-gift-slip{margin:16px 0 0;padding:12px 14px;border:1.5px dashed var(--c-line,#D3CABB);border-radius:12px;background:#FFFDF7}
+.bgc-gift-slip h3{margin:0 0 8px;font-size:14px}
+.bgc-gift-slip ul{margin:0;padding-left:1.1em}
+.bgc-gift-slip p{margin:8px 0 0;font-style:italic}

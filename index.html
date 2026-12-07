@@ -42,9 +42,9 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <link rel="stylesheet" href="/assets/css/base.css?v=13">
 <link rel="stylesheet" href="/assets/css/style1.css?v=13">
 <link rel="stylesheet" href="/assets/css/style2.css?v=13">
-<link rel="stylesheet" href="/assets/css/catalog.css?v=19">
+<link rel="stylesheet" href="/assets/css/catalog.css?v=20">
 <link rel="stylesheet" href="/assets/css/press.css?v=2">
-<link rel="stylesheet" href="/assets/css/cart.css?v=1">
+<link rel="stylesheet" href="/assets/css/cart.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -54,7 +54,7 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <header class="site glass">
 <div class="bar">
 <a class="wordmark" href="/" aria-label="Burundangas, home" data-i18n-aria-label="a.home"><img class="wm-b" src="/assets/img/b-mola.svg?v=13" alt="" width="26" height="36">Burundangas<i aria-hidden="true"></i></a>
-<nav class="main" aria-label="Main" data-i18n-aria-label="a.nav"><a href="/#boxes" data-i18n="nav.boxes">Boxes</a><a href="/#brands" data-i18n="nav.brands">Brands</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#makers" data-i18n="nav.makers">Our makers</a><a href="/#zones" data-i18n="nav.zones">Where we start</a></nav>
+<nav class="main" aria-label="Main" data-i18n-aria-label="a.nav"><a href="/#boxes" data-i18n="nav.boxes">Boxes</a><a href="/#gifts" data-i18n="nav.gifts">Gifts</a><a href="/#brands" data-i18n="nav.brands">Brands</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#makers" data-i18n="nav.makers">Our makers</a><a href="/#zones" data-i18n="nav.zones">Where we start</a></nav>
 <div class="controls">
 <div class="seg" role="group" aria-label="Design style" data-i18n-aria-label="a.style">
 <button type="button" data-set-style="1" aria-pressed="true" aria-label="Style 1" data-i18n-aria-label="a.s1">1</button><button type="button" data-set-style="2" aria-pressed="false" aria-label="Style 2" data-i18n-aria-label="a.s2">2</button><button type="button" data-set-style="3" aria-pressed="false" aria-label="Style 3" data-i18n-aria-label="a.s3">3</button>
@@ -67,7 +67,7 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <a class="btn primary sm cta-desk" href="/#waitlist" data-i18n="cta.join">Join the waitlist</a>
 </div>
 <div class="subbar">
-<nav class="chips" aria-label="Sections" data-i18n-aria-label="a.navm"><a href="/#boxes" data-i18n="nav.boxes">Boxes</a><a href="/#brands" data-i18n="nav.brands">Brands</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#makers" data-i18n="nav.makers">Our makers</a><a href="/#zones" data-i18n="nav.zones">Where we start</a></nav>
+<nav class="chips" aria-label="Sections" data-i18n-aria-label="a.navm"><a href="/#boxes" data-i18n="nav.boxes">Boxes</a><a href="/#gifts" data-i18n="nav.gifts">Gifts</a><a href="/#brands" data-i18n="nav.brands">Brands</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#makers" data-i18n="nav.makers">Our makers</a><a href="/#zones" data-i18n="nav.zones">Where we start</a></nav>
 <a class="btn primary xs" href="/#waitlist" data-i18n="cta.joinshort">Waitlist</a>
 </div>
 </header>
@@ -140,6 +140,16 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <p data-i18n="fz.p">Tamales and other frozen favorites are the next thing we want to bring you. We are still confirming how they would travel, so you cannot order yet. Join the waitlist and we will tell you when there is news.</p>
 <span class="pill" data-i18n="soon">Coming soon</span></div>
 <a class="btn ghost inv" href="#waitlist" data-i18n="fz.btn">Tell me when</a></div>
+</div></section>
+
+<section class="s s-gifts" id="gifts" aria-labelledby="gifts-h"><div class="wrap">
+<div class="s-head"><span class="kick" data-i18n="gifts.kick">Gifts to the USA</span>
+<h2 id="gifts-h" data-i18n="gifts.h2">Send a bit of Panama to your loved ones in the United States!</h2>
+<p class="gifts-lead" data-i18n="gifts.lead">Input your loved one's address and surprise them with a Burundangas Birthday Box!</p>
+<p class="gifts-how" data-i18n="gifts.how">At checkout, choose “Ship to someone else” to add a recipient address, an optional note, a gift receipt and a delivery-date note. Demo only: details stay in this browser.</p>
+<a class="gifts-more" href="/gifts/" data-i18n="gifts.more">See the gift boxes</a>
+</div>
+<div class="grid" data-bg-gifts></div>
 </div></section>
 <section class="s s-windows" id="vitrinas" aria-labelledby="win-h"><div class="wrap">
 <div class="bgk-win chela" id="quesos-chela" data-bg-window="chela">
@@ -215,7 +225,7 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <div class="f"><label for="city" data-i18n="l.city">City &amp; state</label><input id="city" type="text" name="city_state" autocomplete="address-level2" placeholder="e.g. Chicago, IL" data-i18n-placeholder="ph.city"></div>
 </div>
 <div class="f"><label for="interest" data-i18n="l.box">Which box are you most curious about?</label>
-<select id="interest" name="box_interest"><option value="" data-i18n="opt.0">Choose one (optional)</option><option value="Dulcesito Box" data-i18n="opt.1">Dulcesito Box</option><option value="Saladito Box" data-i18n="opt.2">Saladito Box</option><option value="A-Lo-Loco Box" data-i18n="opt.3">A-Lo-Loco Box</option><option value="Buenos Días Box (coming soon)" data-i18n="opt.4">Buenos Días Box (coming soon)</option><option value="TAMALES? Box (coming soon)" data-i18n="opt.5">TAMALES? Box (coming soon)</option><option value="Congelados / frozen (coming soon)" data-i18n="opt.6">Congelados / frozen (coming soon)</option><option value="Not sure yet" data-i18n="opt.7">Not sure yet</option></select></div>
+<select id="interest" name="box_interest"><option value="" data-i18n="opt.0">Choose one (optional)</option><option value="Dulcesito Box" data-i18n="opt.1">Dulcesito Box</option><option value="Salaíto Box" data-i18n="opt.2">Salaíto Box</option><option value="A-Lo-Loco Box" data-i18n="opt.3">A-Lo-Loco Box</option><option value="Buenos Días Box (coming soon)" data-i18n="opt.4">Buenos Días Box (coming soon)</option><option value="Fritanga Box (coming soon)" data-i18n="opt.5">Fritanga Box (coming soon)</option><option value="Congelados / frozen (coming soon)" data-i18n="opt.6">Congelados / frozen (coming soon)</option><option value="Birthday Gift Box" data-i18n="opt.giftb">Birthday Gift Box</option><option value="Christmas Gift Box" data-i18n="opt.giftc">Christmas Gift Box</option><option value="Not sure yet" data-i18n="opt.7">Not sure yet</option></select></div>
 <button class="btn primary big" type="submit" data-i18n="l.submit">Join the waitlist</button>
 <p class="fine" data-i18n="l.fine">We will only use your details to tell you about the Burundangas launch.</p>
 </form>
@@ -225,7 +235,7 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <div class="fgrid">
 <div><a class="wordmark" href="/"><img class="wm-b" src="/assets/img/b-mola.svg?v=13" alt="" width="26" height="36">Burundangas<i aria-hidden="true"></i></a>
 <p class="about" data-i18n="f.about">Panamá's pantry favorites, in curated boxes. Starting in Chicago, Los Angeles, New York and Florida.</p></div>
-<div><h4 data-i18n="f.h1">The boxes</h4><ul><li><a href="/#boxes" data-i18n="f.all">All boxes</a></li><li><a href="/#frozen" data-i18n="f.frozen">Congelados · soon</a></li><li><a href="/#how" data-i18n="nav.how">How it works</a></li></ul></div>
+<div><h4 data-i18n="f.h1">The boxes</h4><ul><li><a href="/#boxes" data-i18n="f.all">All boxes</a></li><li><a href="/gifts/" data-i18n="f.gifts">Gift boxes</a></li><li><a href="/#frozen" data-i18n="f.frozen">Congelados · soon</a></li><li><a href="/#how" data-i18n="nav.how">How it works</a></li></ul></div>
 <div><h4 data-i18n="f.h2">Our story</h4><ul><li><a href="/#makers" data-i18n="f.makers">Our makers &amp; partners</a></li><li><a href="/#zones" data-i18n="nav.zones">Where we start</a></li><li><a href="/#waitlist" data-i18n="cta.join">Join the waitlist</a></li></ul></div>
 <div><h4 data-i18n="f.h3">Contact</h4><ul><li><a href="mailto:hello@burundangas.com">hello@burundangas.com</a></li></ul></div>
 </div>
@@ -265,10 +275,10 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 </div>
 </div>
 
-<script src="/assets/js/i18n.js?v=15"></script>
+<script src="/assets/js/i18n.js?v=16"></script>
 <script src="/assets/js/app.js?v=13"></script>
-<script src="/assets/js/catalog.js?v=19"></script>
+<script src="/assets/js/catalog.js?v=20"></script>
 <script src="/assets/js/zoom.js?v=2"></script>
-<script src="/assets/js/cart.js?v=2"></script>
+<script src="/assets/js/cart.js?v=3"></script>
 </body>
 </html>
