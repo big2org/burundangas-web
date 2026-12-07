@@ -125,7 +125,7 @@ html[data-style="1"] .fpill[aria-pressed="true"]{background:var(--red);color:#ff
 html[data-style="1"] .grid{overflow:visible}
 html[data-style="1"] .card{background:var(--surface);border:0;border-radius:28px;box-shadow:var(--shadow);overflow:visible;display:flex;flex-direction:column}
 html[data-style="1"] .card .ph{position:relative;overflow:visible;background:var(--card-well, var(--sand));border-radius:28px 28px 0 0;min-height:240px;display:flex;align-items:flex-end;justify-content:center;padding:28px 16px 0}
-html[data-style="1"] .card .box-lid{position:relative;z-index:1;width:78%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:12px;box-shadow:0 16px 30px -16px rgba(0,0,0,.4);transform:translateY(18px)}
+html[data-style="1"] .card .kraft-box{position:relative;z-index:1;width:78%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:0;background:transparent;box-shadow:none;transform:translateY(18px)}
 html[data-style="1"] .card .burst{position:absolute;inset:0;z-index:2;pointer-events:none}
 html[data-style="1"] .card .burst .p{position:absolute;height:auto;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28));animation:bg-float 4.8s ease-in-out infinite}
 html[data-style="1"] .card .burst .p1{width:34%;left:4%;bottom:8%;transform:rotate(-16deg)}
