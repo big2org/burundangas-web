@@ -67,10 +67,11 @@ input::placeholder{color:#8a817a}
 .s-boxes{background:var(--cream)}.count{margin:-10px 0 26px;font-size:.95rem}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .card{border:3px solid var(--ink);border-radius:30px;overflow:hidden;background:var(--paper);box-shadow:0 8px 0 var(--ink);display:flex;flex-direction:column}
-.card .ph{position:relative;height:230px;border-bottom:3px solid var(--ink);overflow:hidden}
-.c-dulce .ph{background:var(--pink)}.c-salado .ph{background:var(--yellow)}.c-loco .ph{background:var(--red2)}.c-tamales .ph{background:var(--teal)}.c-buenos .ph{background:var(--mango)}
-.card .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:18px;background:url('/es/assets/img/illus/mola-band.svg') repeat-x;background-size:auto 18px;border-top:3px solid var(--ink)}
-.card .ph::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.28);right:-60px;top:-80px}
+.card .ph{position:relative;height:250px;border-bottom:3px solid var(--ink);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding:20px 16px 0}
+.c-dulce .ph{background:#F3E0D6}.c-salado .ph{background:#F1E8CC}.c-loco .ph{background:#F0DFC8}.c-tamales .ph{background:#E8D8C4}.c-buenos .ph{background:#D9E6E2}
+.card .ph::after{display:none}
+.card .ph::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.28);right:-60px;top:-80px;pointer-events:none}
+.card .kraft-box{position:relative;z-index:1;width:68%;max-width:240px;height:auto;object-fit:contain;transform:translateY(10px)}
 .badge{position:absolute;left:14px;top:14px;z-index:3;background:var(--paper);border:2.5px solid var(--ink);border-radius:999px;font:800 .72rem/1 var(--font);padding:7px 12px}.badge.soon{background:var(--ink);color:var(--yellow)}
 .burst{position:absolute;inset:0 0 18px}.burst .p{position:absolute;bottom:6px;height:78%;width:auto;filter:drop-shadow(0 6px 0 rgba(28,27,26,.28))}
 .burst .p1{left:12%;transform:rotate(-8deg)}.burst .p2{left:40%;transform:rotate(4deg);height:86%}.burst .p3{right:8%;transform:rotate(10deg)}
