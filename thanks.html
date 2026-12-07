@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>
-(function(){var d=document.documentElement,s,t,l;try{s=localStorage.getItem('bg-style');t=localStorage.getItem('bg-theme');l=localStorage.getItem('bg-lang')}catch(e){}
+(function(){var d=document.documentElement,s,t,l;
+try{s=localStorage.getItem('bg-style-v2');
+if(s!=='1'&&s!=='2'&&s!=='3'){var o=localStorage.getItem('bg-style');s=o==='1'?'3':o==='2'?'1':o==='3'?'2':null;if(s)try{localStorage.setItem('bg-style-v2',s)}catch(e){}}
+t=localStorage.getItem('bg-theme');l=localStorage.getItem('bg-lang')}catch(e){}
 if(s!=='1'&&s!=='2'&&s!=='3')s='1';if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
 if(l!=='en'&&l!=='es')l=((navigator.language||'en').toLowerCase().indexOf('es')===0)?'es':'en';
 d.setAttribute('data-style',s);d.setAttribute('data-theme',t);d.setAttribute('lang',l);
@@ -14,17 +17,17 @@ if(/onrender\.com$/.test(location.hostname)){var m=document.createElement('meta'
 <title data-i18n="title.thanks">Thank you · Burundangas</title>
 <meta name="description" content="You're on the Burundangas waitlist.">
 <meta name="robots" content="noindex,follow">
-<meta name="theme-color" content="#F6F2EB" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141312" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F1E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15110D" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://burundangas.com/thanks.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/base.css?v=3">
-<link rel="stylesheet" href="/assets/css/style2.css?v=3">
-<link rel="stylesheet" href="/assets/css/style3.css?v=3">
+<link rel="stylesheet" href="/assets/css/base.css?v=4">
+<link rel="stylesheet" href="/assets/css/style1.css?v=4">
+<link rel="stylesheet" href="/assets/css/style2.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -67,7 +70,7 @@ if(/onrender\.com$/.test(location.hostname)){var m=document.createElement('meta'
 <div class="dia wide" aria-hidden="true"></div>
 <div class="legal"><span>© 2026 Burundangas</span><span data-i18n="f.legal">Pre-launch: nothing on this site is an offer for sale. Box contents, launch areas and timing may change.</span></div>
 </div></footer>
-<script src="/assets/js/i18n.js?v=3"></script>
-<script src="/assets/js/app.js?v=3"></script>
+<script src="/assets/js/i18n.js?v=4"></script>
+<script src="/assets/js/app.js?v=4"></script>
 </body>
 </html>

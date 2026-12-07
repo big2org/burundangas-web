@@ -23,13 +23,13 @@
       b.setAttribute('aria-pressed',String(t==='dark'));
       b.setAttribute('title', t==='dark'?dict['js.light']:dict['js.dark']);
     });
-    var c={'1':['#F6F2EB','#141312'],'2':['#FFF6E4','#1A1424'],'3':['#F3F0FA','#0B0B14']}[d.getAttribute('data-style')]||['#F6F2EB','#141312'];
+    var c={'1':['#F7F1E6','#15110D'],'2':['#F3F0FA','#0B0B14'],'3':['#F6F2EB','#141312']}[d.getAttribute('data-style')]||['#F7F1E6','#15110D'];
     document.querySelectorAll('meta[name="theme-color"]').forEach(function(x){x.setAttribute('content',t==='dark'?c[1]:c[0]);x.removeAttribute('media');});
   }
   function applyTheme(t){d.setAttribute('data-theme',t);syncTheme();}
   document.addEventListener('click',function(e){
     var b=e.target.closest('[data-set-style],[data-set-lang],[data-toggle-theme]'); if(!b)return;
-    if(b.hasAttribute('data-set-style')){var s=b.getAttribute('data-set-style');applyStyle(s);store('bg-style',s);syncTheme();}
+    if(b.hasAttribute('data-set-style')){var s=b.getAttribute('data-set-style');applyStyle(s);store('bg-style-v2',s);syncTheme();}
     else if(b.hasAttribute('data-set-lang')){var l=b.getAttribute('data-set-lang');applyLang(l);store('bg-lang',l);}
     else {var t=d.getAttribute('data-theme')==='dark'?'light':'dark';applyTheme(t);store('bg-theme',t);}
   });
