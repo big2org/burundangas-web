@@ -139,8 +139,8 @@
     q.id = String(p.id);
     q.price = Math.max(CONFIG.minPrice, Number(p.price) || 0);                 // min item price rule
     q.cents = round(q.price * 100);
-    q.weightEst = !(Number(p.weightOz) > 0);
-    q.weightOz = q.weightEst ? CONFIG.defaultWeightOz : Number(p.weightOz);
+    q.weightEst = !(Number(p.weightOz) > 0) || p.weightEstimated === true;
+    q.weightOz = Number(p.weightOz) > 0 ? Number(p.weightOz) : CONFIG.defaultWeightOz;
     if (q.weightOz > CONFIG.itemMaxOz && window.console) console.warn('[cart] item over recommended max weight', q.id, q.weightOz + 'oz');
     var tiers = p.tiers;
     if ((!tiers || !tiers.length) && isPascual12(q)) tiers = [{ min: CONFIG.volumeTier.min, pct: CONFIG.volumeTier.pct }];
@@ -155,13 +155,37 @@
     (list || []).forEach(function (p) { if (!p || p.id == null) return; var n = normalize(p); if (!catalog[n.id]) order.push(n.id); catalog[n.id] = n; });
     emit();
   }
+  function extList() {
+    var ext = window.BG_PRODUCTS || (window.BG_CATALOG && (window.BG_CATALOG.products || window.BG_CATALOG));
+    if (!ext) return null;
+    if (!Array.isArray(ext)) ext = Object.keys(ext).map(function (k) { var o = ext[k]; o.id = o.id || k; return o; });
+    return ext;
+  }
   function loadCatalog() {
     catalog = {}; order = [];
     FALLBACK.forEach(function (p) { var n = normalize(p); catalog[n.id] = n; order.push(n.id); });
-    var ext = window.BG_PRODUCTS || window.BG_CATALOG;
-    if (ext) { if (!Array.isArray(ext)) ext = Object.keys(ext).map(function (k) { var o = ext[k]; o.id = o.id || k; return o; }); registerProducts(ext); }
+    var ext = extList(); if (ext) registerProducts(ext);
   }
-  function product(id) { if (!catalog[id] && (window.BG_PRODUCTS || window.BG_CATALOG)) loadCatalog(); return catalog[id] || null; }
+  function product(id) { return catalog[id] || null; }
+  // Pages without catalog.js (cart, checkout, /es/) fetch the shared catalog themselves when the cart holds ids we do not know yet.
+  var CATALOG_URL = '/assets/data/products.json', readyP = null;
+  function mapRaw(d) {
+    var brands = {}; (d.brands || []).forEach(function (b) { brands[b.id] = b; });
+    return (d.products || []).map(function (p) {
+      var q = {}; for (var k in p) q[k] = p[k];
+      q.brandId = p.brand; q.brand = (brands[p.brand] || {}).name || p.brand; q.img = p.image; q.variant = p.unit;
+      q.type = p.category === 'box' ? 'box' : 'item'; if (p.unit === '12-pack') q.pack = 12;
+      q.tiers = (p.tiers || []).map(function (x) { return { min: x.minQty, pct: x.discountPct }; });
+      return q;
+    });
+  }
+  function ensureCatalog() {
+    if (readyP) return readyP;
+    var missing = state.items.some(function (i) { return !catalog[i.id]; });
+    if (!missing || !window.fetch) return (readyP = Promise.resolve());
+    readyP = window.fetch(CATALOG_URL, { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (d) { registerProducts(mapRaw(d)); }).catch(function () { });
+    return readyP;
+  }
   function tierFor(p, qty) { var cur = null; p.tiers.forEach(function (x) { if (qty >= x.min) cur = x; }); return cur; }
   function nextTier(p, qty) { for (var i = 0; i < p.tiers.length; i++) if (qty < p.tiers[i].min) return p.tiers[i]; return null; }
 
@@ -242,6 +266,7 @@
 
   // ---------- shared renderers ----------
   var ICON_BAG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
+  function pname(p) { return (isEs() && p.name_es) ? p.name_es : p.name; }
   function unitLabel(p) { return p.pack === 12 ? t('pack12') : (p.type === 'box' ? t('box') : (p.variant || '')); }
   function stepperHTML(id, qty) {
     return '<div class="bgc-stepper" role="group" aria-label="' + esc(t('qty')) + '"><button type="button" data-bgc-dec="' + esc(id) + '" aria-label="' + esc(t('dec')) + '">&minus;</button><output aria-live="polite">' + qty + '</output><button type="button" data-bgc-inc="' + esc(id) + '" aria-label="' + esc(t('inc')) + '">+</button></div>';
@@ -255,7 +280,7 @@
   function lineHTML(l, big) {
     var p = l.p;
     return '<li class="' + (big ? 'bgc-cartline' : 'bgc-line') + '" data-line="' + esc(p.id) + '"><div class="bgc-thumb"><img src="' + esc(p.img) + '" alt="" loading="lazy"></div><div>' +
-      '<p class="bgc-lname">' + esc(p.name) + '</p><p class="bgc-lvar">' + esc(p.brand || '') + (unitLabel(p) ? ' · ' + esc(unitLabel(p)) : '') + ' · ' + money(l.unit) + ' ' + esc(t('each')) + '</p>' +
+      '<p class="bgc-lname">' + esc(pname(p)) + '</p><p class="bgc-lvar">' + esc(p.brand || '') + (unitLabel(p) ? ' · ' + esc(unitLabel(p)) : '') + ' · ' + money(l.unit) + ' ' + esc(t('each')) + '</p>' +
       tierLineHTML(l) + '<div class="bgc-lrow">' + stepperHTML(p.id, l.qty) + priceHTML(l) + '</div><button type="button" class="bgc-rm" data-bgc-rm="' + esc(p.id) + '">' + esc(t('remove')) + '</button></div></li>';
   }
   function upsellList(n) {
@@ -270,7 +295,7 @@
   function upsellHTML(n) {
     var u = upsellList(n); if (!u.length) return '';
     return '<div class="bgc-ups"><h3>' + esc(t('also')) + '</h3>' + u.map(function (p) {
-      return '<div class="bgc-up"><div class="bgc-thumb"><img src="' + esc(p.img) + '" alt="" loading="lazy"></div><div><b>' + esc(p.name) + '</b><small>' + esc(p.brand || '') + ' · ' + money(p.cents) + '</small></div><button type="button" class="bgc-btn sm ghost" data-product-id="' + esc(p.id) + '" data-bgc-upsell>' + esc(t('addShort')) + '</button></div>';
+      return '<div class="bgc-up"><div class="bgc-thumb"><img src="' + esc(p.img) + '" alt="" loading="lazy"></div><div><b>' + esc(pname(p)) + '</b><small>' + esc(p.brand || '') + ' · ' + money(p.cents) + '</small></div><button type="button" class="bgc-btn sm ghost" data-product-id="' + esc(p.id) + '" data-bgc-upsell>' + esc(t('addShort')) + '</button></div>';
     }).join('') + '</div>';
   }
   function shipBarHTML(tt) {
@@ -378,13 +403,14 @@
     });
   }
   function mountBanner() {
-    var tb = document.querySelector('.topbar'); if (!tb) return;
+    var tb = document.querySelector('.topbar'); if (!tb || document.querySelector('.ship-bar')) return; // another banner already promises free shipping
     var s = tb.querySelector('.bgc-banner'); if (!s) { s = document.createElement('span'); s.className = 'bgc-banner'; tb.appendChild(s); }
     s.textContent = ' · ' + t('shipBanner');
   }
   var BOXMAP = { dulce: 'box-dulcesito', salado: 'box-saladito', loco: 'box-a-lo-loco' };
   function mountBuyRows() {
-    Array.prototype.forEach.call(document.querySelectorAll('article.card'), function (card) {
+    var own = !!document.querySelector('script[src*="catalog.js"]'); // catalog.js renders its own buttons
+    if (!own) Array.prototype.forEach.call(document.querySelectorAll('article.card'), function (card) {
       if (card.querySelector('[data-product-id]') || card.classList.contains('is-soon')) return;
       var m = /\bc-(dulce|salado|loco)\b/.exec(card.className); if (!m) return;
       var p = product(BOXMAP[m[1]]); if (!p) return;
@@ -445,13 +471,13 @@
 
   function refreshAll() { refreshIcons(false); renderDrawer(); }
   function init() {
-    mountIcons(); mountBanner(); mountBuyRows(); refreshIcons(false);
+    mountIcons(); mountBanner(); mountBuyRows(); refreshIcons(false); ensureCatalog();
     onChange(function () { refreshIcons(false); renderDrawer(); });
     try { new MutationObserver(function () { mountBanner(); mountBuyRows(); refreshAll(); emit(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); } catch (e) { }
     if (/(?:^|[?&])cart=open(?:&|$)/.test(location.search)) open();
   }
   window.BurundangasCart = { config: CONFIG, t: t, esc: esc, money: money, fmtWeight: fmtWeight, fmtDate: fmtDate, nextBizDay: nextBizDay, langKey: langKey, isEs: isEs, product: product, products: function () { return order.map(function (i) { return catalog[i]; }); },
-    registerProducts: registerProducts, add: add, setQty: setQty, remove: remove, clear: clear, setPromo: setPromo, totals: totals, open: open, close: close, onChange: onChange, count: count,
+    registerProducts: registerProducts, ready: function () { return ensureCatalog(); }, pname: pname, add: add, setQty: setQty, remove: remove, clear: clear, setPromo: setPromo, totals: totals, open: open, close: close, onChange: onChange, count: count,
     html: { line: lineHTML, shipBar: shipBarHTML, totalsRows: totalsRowsHTML, express: expressHTML, upsell: upsellHTML, promo: promoHTML, overweight: overweightHTML, weightLine: weightLine, tierLine: tierLineHTML, stepper: stepperHTML }, refreshIcons: refreshIcons, remountBuyRows: mountBuyRows };
   load(); loadCatalog(); // data first, so page scripts that run before DOMContentLoaded can read it
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
