@@ -6,10 +6,10 @@
   var SLANG=H.getAttribute('data-voice')==='slang';
   function lang(){return (H.getAttribute('lang')||'en').toLowerCase().indexOf('es')===0?'es':'en'}
   var T={
-    en:{add:'Add to cart',demo:'demo price',inside:'What\u2019s inside',items:'items',couldbe:'Could be\u2026',withx:'with',andx:'and',shuffle:'Another combo',launch:'Launch box',soon:'Coming soon',close:'Close',products:'products',all:'All',source:'Photos & names from',concept:'Concept render',bb:'By Burundangas',imp:'US import check',emerging:'New find',view:'See products',pack12:'Sold by the 12-pack \u00b7 10% off when you buy 6+',est:'est.',pick:'Join the waitlist',brandsNote:'Tap a brand to see its products.',per:'per',cold:'Ships cold',cats:{cookies:'Cookies',crackers:'Crackers',candy:'Candy',nuts:'Nuts & seeds',snacks:'Snacks',drinks:'Drinks',sweets:'Sweets',dairy:'Dairy',meat:'Chorizos',frozen:'Frozen',pantry:'Pantry',sauces:'Hot sauces',coffee:'Coffee','plant-based':'Plant-based',box:'Boxes'}},
-    es:{add:'Agregar al carrito',demo:'precio demo',inside:'Qu\u00e9 trae',items:'productos',couldbe:'Podr\u00eda ser\u2026',withx:'con',andx:'y',shuffle:'Otra combinaci\u00f3n',launch:'Caja de lanzamiento',soon:'Muy pronto',close:'Cerrar',products:'productos',all:'Todo',source:'Fotos y nombres de',concept:'Render de concepto',bb:'By Burundangas',imp:'Revisi\u00f3n de importaci\u00f3n a EE. UU.',emerging:'Nuevo hallazgo',view:'Ver productos',pack12:'Se vende por paquete de 12 \u00b7 10% menos comprando 6+',est:'aprox.',pick:'\u00danete a la lista',brandsNote:'Toca una marca para ver sus productos.',per:'por',cold:'Viaja fr\u00edo',cats:{cookies:'Galletas',crackers:'Galletas saladas',candy:'Caramelos',nuts:'Semillas',snacks:'Snacks',drinks:'Bebidas',sweets:'Dulces',dairy:'L\u00e1cteos',meat:'Chorizos',frozen:'Congelados',pantry:'Despensa',sauces:'Picantes',coffee:'Caf\u00e9','plant-based':'A base de plantas',box:'Cajas'}}
+    en:{add:'Add to cart',demo:'demo price',inside:'What\u2019s inside',items:'items',couldbe:'Could be\u2026',withx:'with',andx:'and',shuffle:'Another combo',launch:'Launch box',soon:'Coming soon',close:'Close',products:'products',all:'All',source:'Photos & names from',concept:'Concept render',bb:'By Burundangas',imp:'US import check',emerging:'New find',view:'See products',pack12:'Sold by the 12-pack \u00b7 10% off when you buy 6+',est:'est.',pick:'Join the waitlist',brandsNote:'Tap a brand to see its products.',per:'per',cold:'Ships cold',look:'A closer look',photos:'Customer photos',cats:{cookies:'Cookies',crackers:'Crackers',candy:'Candy',nuts:'Nuts & seeds',snacks:'Snacks',drinks:'Drinks',sweets:'Sweets',dairy:'Dairy',meat:'Chorizos',frozen:'Frozen',pantry:'Pantry',sauces:'Hot sauces',coffee:'Coffee','plant-based':'Plant-based',box:'Boxes'}},
+    es:{add:'Agregar al carrito',demo:'precio demo',inside:'Qu\u00e9 trae',items:'productos',couldbe:'Podr\u00eda ser\u2026',withx:'con',andx:'y',shuffle:'Otra combinaci\u00f3n',launch:'Caja de lanzamiento',soon:'Muy pronto',close:'Cerrar',products:'productos',all:'Todo',source:'Fotos y nombres de',concept:'Render de concepto',bb:'By Burundangas',imp:'Revisi\u00f3n de importaci\u00f3n a EE. UU.',emerging:'Nuevo hallazgo',view:'Ver productos',pack12:'Se vende por paquete de 12 \u00b7 10% menos comprando 6+',est:'aprox.',pick:'\u00danete a la lista',brandsNote:'Toca una marca para ver sus productos.',per:'por',cold:'Viaja fr\u00edo',look:'\u00c9chale un ojo',photos:'Fotos de clientes',cats:{cookies:'Galletas',crackers:'Galletas saladas',candy:'Caramelos',nuts:'Semillas',snacks:'Snacks',drinks:'Bebidas',sweets:'Dulces',dairy:'L\u00e1cteos',meat:'Chorizos',frozen:'Congelados',pantry:'Despensa',sauces:'Picantes',coffee:'Caf\u00e9','plant-based':'A base de plantas',box:'Cajas'}}
   };
-  if(SLANG){T.es.add='Pa\u2019l carrito';T.es.shuffle='\u00a1Otra mi fren!';T.es.couldbe='Puede que te salga\u2026';T.es.emerging='Nuevito';T.es.brandsNote='Dale a una marca y mira lo que trae.';}
+  if(SLANG){T.es.add='Pa\u2019l carrito';T.es.shuffle='\u00a1Otra mi fren!';T.es.couldbe='Puede que te salga\u2026';T.es.emerging='Nuevito';T.es.brandsNote='Dale a una marca y mira lo que trae.';T.es.look='\u00c9chale un ojo';}
   function t(k){return T[lang()][k]}
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function pname(p){return lang()==='es'?(p.name_es||p.name):p.name}
@@ -38,6 +38,14 @@
       sl:['Caja Fog\u00f3n','El desayuno de la abuela, en AirFryer.','Chorizo table\u00f1o, bollo en rebanadas, torrejitas, empanadas de queso, chorizo con culantro y tamalitos.']}
   ];
   function bcopy(b){return SLANG&&lang()==='es'?b.sl:b[lang()]}
+  function pimg(p,badges){
+    var hi=p.imageHi||p.image, src=p.image||hi;
+    var srcset=src+' 640w'+(hi&&hi!==src?', '+hi+' 1200w':'');
+    return '<div class="bgk-ph" data-zoom-src="'+esc(hi)+'">'+
+      '<img src="'+esc(src)+'" srcset="'+esc(srcset)+'" sizes="(max-width:560px) 44vw, (max-width:960px) 28vw, 260px" alt="'+esc(pname(p))+'" loading="lazy" width="640" height="640">'+
+      '<button type="button" class="bgk-loupe" data-look aria-label="'+esc(t('look'))+'"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>'+
+      (badges||'')+'</div>';
+  }
   /* ---------- product card ---------- */
   function pcard(p,opt){
     opt=opt||{};
@@ -47,7 +55,7 @@
     var size=(p.sizes&&p.sizes[0])?p.sizes[0]:'';
     var w=p.weightOz?(p.weightOz+' oz'+(p.weightEstimated?' '+t('est'):'')):'';
     return '<article class="bgk-p'+(p.concept?' is-concept':'')+'" data-cat="'+esc(p.category)+'">'+
-      '<div class="bgk-ph"><img src="'+esc(p.image)+'" alt="'+esc(pname(p))+'" loading="lazy" width="380" height="380">'+badges+'</div>'+
+      pimg(p,badges)+
       '<div class="bgk-pb"><span class="bgk-brand">'+esc((BRANDS[p.brand]||{}).name||'')+'</span>'+
       '<h4>'+esc(pname(p))+'</h4>'+
       '<span class="bgk-meta">'+esc([p.unit,size&&size!==p.unit?size:'',w].filter(Boolean).join(' \u00b7 '))+'</span>'+
@@ -126,7 +134,7 @@
   function renderAll(){if(!DATA)return;renderBrands();renderBoxes();renderWindows();
     D.querySelectorAll('[data-bg-shipbar]').forEach(function(n){n.textContent=DATA.freeShippingText[lang()]});
     D.dispatchEvent(new CustomEvent('bg:catalog-render',{detail:{scope:'page'}}));}
-  var ready=fetch('/assets/data/products.json?v=16',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
+  var ready=fetch('/assets/data/products.json?v=18',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
     DATA=d;d.products.forEach(function(p){PRODUCTS[p.id]=p});d.brands.forEach(function(b){BRANDS[b.id]=b});
     window.BG_CATALOG=d;
     /* cart.js bridge: BG_PRODUCTS (array) in the field names cart.js reads */
