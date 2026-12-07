@@ -205,6 +205,10 @@
   function go(n) { S.step = n; S.errors = {}; persist(); renderCheckout(); var h = host.querySelector('.bgc-steps'); if (h && h.scrollIntoView) h.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
 
   function expressFill(m) {
+    if (m === 'card' || m === 'yappy') {
+      S.pay = m; S.errors = {}; S.step = 4; persist(); renderCheckout();
+      return;
+    }
     S.contact = JSON.parse(JSON.stringify(DEMO.contact)); S.ship = JSON.parse(JSON.stringify(DEMO.ship)); S.method = 'ground'; S.pay = m; S.errors = {}; S.step = 5; persist(); renderCheckout();
   }
 
@@ -250,7 +254,7 @@
   C.ready().then(function () {
   C.onChange(function () { if (page === 'cart') renderCartPage(); });
   try { new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] }); } catch (e) { }
-  if (page === 'checkout') { var m = /[?&]express=(applepay|gpay|link)/.exec(location.search); if (m && C.totals().lines.length) { expressFill(m[1]); try { history.replaceState(null, '', location.pathname); } catch (e) { } return; } }
+  if (page === 'checkout') { var m = /[?&]express=(applepay|gpay|link|card|yappy)/.exec(location.search); if (m && C.totals().lines.length) { expressFill(m[1]); try { history.replaceState(null, '', location.pathname); } catch (e) { } return; } }
   render();
   });
 })();
