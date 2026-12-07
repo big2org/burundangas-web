@@ -5,8 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>
 (function(){var d=document.documentElement,s,t,l;
-try{s=localStorage.getItem('bg-style-v2');
-if(s!=='1'&&s!=='2'&&s!=='3'){var o=localStorage.getItem('bg-style');s=o==='1'?'3':o==='2'?'1':o==='3'?'2':null;if(s)try{localStorage.setItem('bg-style-v2',s)}catch(e){}}
+try{s=localStorage.getItem('bg-style-v3');
+if(s!=='1'&&s!=='2'&&s!=='3'){
+var v2=localStorage.getItem('bg-style-v2');
+if(v2==='1'||v2==='2'||v2==='3'){s=v2==='2'?'3':v2==='3'?'2':v2;}
+else{var o=localStorage.getItem('bg-style');s=o==='1'?'2':o==='2'?'1':o==='3'?'3':null;}
+if(s)try{localStorage.setItem('bg-style-v3',s)}catch(e){}}
 t=localStorage.getItem('bg-theme');l=localStorage.getItem('bg-lang')}catch(e){}
 if(s!=='1'&&s!=='2'&&s!=='3')s='1';if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
 if(l!=='en'&&l!=='es')l=((navigator.language||'en').toLowerCase().indexOf('es')===0)?'es':'en';
@@ -35,9 +39,9 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://burundangas.com/assets/img/og-image.jpg">
-<link rel="stylesheet" href="/assets/css/base.css?v=5">
-<link rel="stylesheet" href="/assets/css/style1.css?v=5">
-<link rel="stylesheet" href="/assets/css/style2.css?v=5">
+<link rel="stylesheet" href="/assets/css/base.css?v=7">
+<link rel="stylesheet" href="/assets/css/style1.css?v=7">
+<link rel="stylesheet" href="/assets/css/style2.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -180,7 +184,30 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <div class="dia wide" aria-hidden="true"></div>
 <div class="legal"><span>© 2026 Burundangas</span><span data-i18n="f.legal">Pre-launch: nothing on this site is an offer for sale. Box contents, launch areas and timing may change.</span></div>
 </div></footer>
-<script src="/assets/js/i18n.js?v=5"></script>
-<script src="/assets/js/app.js?v=5"></script>
+<div class="pop-root" id="email-pop" hidden aria-hidden="true">
+<div class="pop-backdrop" data-pop-dismiss></div>
+<div class="pop-dialog" role="dialog" aria-modal="true" aria-labelledby="pop-h" aria-describedby="pop-lede" tabindex="-1">
+<button type="button" class="pop-close" data-pop-dismiss aria-label="Close" data-i18n-aria-label="pop.close">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+</button>
+<p class="kick" data-i18n="pop.kick">Waitlist</p>
+<h2 id="pop-h" data-i18n="pop.h">Get first dibs on the box</h2>
+<p id="pop-lede" class="lede" data-i18n="pop.lede">Leave your email and we will write when the first boxes are ready in your area.</p>
+<form class="pop-form" name="waitlist-popup" method="POST" action="https://formsubmit.co/admin@big-2.org">
+<input type="hidden" name="_subject" value="Burundangas waitlist (popup)">
+<input type="hidden" name="_next" value="https://burundangas.com/thanks.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="source" value="popup">
+<div class="f"><label for="pop-email"><span data-i18n="l.email">Email</span> <span class="req">*</span></label><input id="pop-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" data-i18n-placeholder="ph.email"></div>
+<div class="f"><label for="pop-city"><span data-i18n="pop.city">City &amp; state (optional)</span></label><input id="pop-city" type="text" name="city_state" autocomplete="address-level2" placeholder="e.g. Chicago, IL" data-i18n-placeholder="ph.city"></div>
+<button class="btn primary big" type="submit" data-i18n="l.submit">Join the waitlist</button>
+<p class="fine" data-i18n="l.fine">We will only use your details to tell you about the Burundangas launch.</p>
+</form>
+</div>
+</div>
+
+<script src="/assets/js/i18n.js?v=7"></script>
+<script src="/assets/js/app.js?v=7"></script>
 </body>
 </html>
