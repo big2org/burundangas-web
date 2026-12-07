@@ -208,3 +208,6 @@ html[data-theme="dark"] .bgc-sfld input{background:#2a2724;border-color:#3a3632;
 .bgc-gift-slip p{margin:8px 0 0;font-style:italic}
 
 .bgc-gift .gift-from{margin:8px 0 10px;padding:10px 12px;border-radius:10px;background:#F3FBFA;border:1.5px solid #14A3A0;color:inherit;font-weight:700}
+
+html[data-theme="dark"] .bgc-gift-slip{background:#2A241C;color:var(--c-text,#F3EEE6)}
+html[data-theme="dark"] .bgc-paydemo{background:#3A3118;color:#F6E7B2}
