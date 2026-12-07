@@ -63,7 +63,7 @@
    "origin": "Panamá · since 1907",
    "blurb_en": "Panama's classic coffee.",
    "blurb_es": "El café clásico de Panamá.",
-   "productCount": 5
+   "productCount": 8
   },
   {
    "id": "cafe-unido",
@@ -73,7 +73,7 @@
    "origin": "Panamá City",
    "blurb_en": "Specialty coffee from Panamá City.",
    "blurb_es": "Café de especialidad de Ciudad de Panamá.",
-   "productCount": 3
+   "productCount": 6
   },
   {
    "id": "tropicales",
@@ -156,7 +156,7 @@
    "origin": "Penonomé, Coclé",
    "blurb_en": "Family-farm Robusta coffee from Coclé.",
    "blurb_es": "Café Robusta de finca familiar en Coclé.",
-   "productCount": 2
+   "productCount": 5
   },
   {
    "id": "mayamei",
@@ -256,7 +256,7 @@
    "origin": "Curated",
    "blurb_en": "Curated boxes.",
    "blurb_es": "Cajas curadas.",
-   "productCount": 6
+   "productCount": 8
   }
  ],
  "products": [
@@ -973,7 +973,9 @@
    "privateLabel": false,
    "concept": false,
    "importFlag": "",
-   "tags": [],
+   "tags": [
+    "pods"
+   ],
    "imageHi": "/assets/img/catalog-hi/unido-harpia.webp",
    "imageSourcePx": 839
   },
@@ -5657,6 +5659,240 @@
    "price": 42.99,
    "image": "/assets/img/catalog/box-christmas.webp",
    "imageHi": "/assets/img/catalog-hi/box-christmas.webp"
+  },
+  {
+   "id": "duran-kcups",
+   "name": "Café Durán K-Cups (12)",
+   "name_es": "Café Durán K-Cups (12)",
+   "brand": "cafe-duran",
+   "category": "coffee",
+   "unit": "12-count",
+   "sizes": [
+    "12 K-Cups"
+   ],
+   "weightOz": 6.0,
+   "weightEstimated": true,
+   "price": 13.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/duran-kcups.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/duran-kcups.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "duran-nespresso",
+   "name": "Café Durán Nespresso Original capsules (10)",
+   "name_es": "Cápsulas Café Durán Nespresso Original (10)",
+   "brand": "cafe-duran",
+   "category": "coffee",
+   "unit": "10-count",
+   "sizes": [
+    "10 capsules"
+   ],
+   "weightOz": 4.0,
+   "weightEstimated": true,
+   "price": 11.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/duran-nespresso.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/duran-nespresso.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "duran-dolce-gusto",
+   "name": "Café Durán Dolce Gusto capsules (12)",
+   "name_es": "Cápsulas Café Durán Dolce Gusto (12)",
+   "brand": "cafe-duran",
+   "category": "coffee",
+   "unit": "12-count",
+   "sizes": [
+    "12 capsules"
+   ],
+   "weightOz": 5.5,
+   "weightEstimated": true,
+   "price": 12.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/duran-dolce-gusto.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/duran-dolce-gusto.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "unido-kcups",
+   "name": "Café Unido K-Cups (12)",
+   "name_es": "Café Unido K-Cups (12)",
+   "brand": "cafe-unido",
+   "category": "coffee",
+   "unit": "12-count",
+   "sizes": [
+    "12 K-Cups"
+   ],
+   "weightOz": 6.0,
+   "weightEstimated": true,
+   "price": 15.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/unido-kcups.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/unido-kcups.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "unido-nespresso",
+   "name": "Café Unido Nespresso Original capsules (10)",
+   "name_es": "Cápsulas Café Unido Nespresso Original (10)",
+   "brand": "cafe-unido",
+   "category": "coffee",
+   "unit": "10-count",
+   "sizes": [
+    "10 capsules"
+   ],
+   "weightOz": 4.0,
+   "weightEstimated": true,
+   "price": 13.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/unido-nespresso.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/unido-nespresso.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "unido-dolce-gusto",
+   "name": "Café Unido Dolce Gusto capsules (12)",
+   "name_es": "Cápsulas Café Unido Dolce Gusto (12)",
+   "brand": "cafe-unido",
+   "category": "coffee",
+   "unit": "12-count",
+   "sizes": [
+    "12 capsules"
+   ],
+   "weightOz": 5.5,
+   "weightEstimated": true,
+   "price": 14.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/unido-dolce-gusto.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/unido-dolce-gusto.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "rogusta-kcups",
+   "name": "Café Rogusta K-Cups (12)",
+   "name_es": "Café Rogusta K-Cups (12)",
+   "brand": "cafe-rogusta",
+   "category": "coffee",
+   "unit": "12-count",
+   "sizes": [
+    "12 K-Cups"
+   ],
+   "weightOz": 6.0,
+   "weightEstimated": true,
+   "price": 14.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/rogusta-kcups.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/rogusta-kcups.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "rogusta-nespresso",
+   "name": "Café Rogusta Nespresso Original capsules (10)",
+   "name_es": "Cápsulas Café Rogusta Nespresso Original (10)",
+   "brand": "cafe-rogusta",
+   "category": "coffee",
+   "unit": "10-count",
+   "sizes": [
+    "10 capsules"
+   ],
+   "weightOz": 4.0,
+   "weightEstimated": true,
+   "price": 12.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/rogusta-nespresso.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/rogusta-nespresso.webp",
+   "imageSourcePx": 1200
+  },
+  {
+   "id": "rogusta-dolce-gusto",
+   "name": "Café Rogusta Dolce Gusto capsules (12)",
+   "name_es": "Cápsulas Café Rogusta Dolce Gusto (12)",
+   "brand": "cafe-rogusta",
+   "category": "coffee",
+   "unit": "12-count",
+   "sizes": [
+    "12 capsules"
+   ],
+   "weightOz": 5.5,
+   "weightEstimated": true,
+   "price": 13.99,
+   "priceIsDemo": true,
+   "currency": "USD",
+   "tiers": [],
+   "image": "/assets/img/catalog/rogusta-dolce-gusto.webp",
+   "privateLabel": false,
+   "concept": true,
+   "importFlag": "",
+   "tags": [
+    "pods"
+   ],
+   "imageHi": "/assets/img/catalog-hi/rogusta-dolce-gusto.webp",
+   "imageSourcePx": 1200
   }
  ],
  "generatedNote": "PROTOTYPE DATA. All prices are DEMO placeholders (USD, min 2.00). No sales are real. Photos belong to their brands/retailers; concept=true items are AI renders of Burundangas private-label ideas."

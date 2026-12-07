@@ -42,7 +42,9 @@ html[data-style="1"] .btn.ghost{background:rgba(255,255,255,.16);color:#fff;bord
 html[data-style="1"] .btn.sm{padding:9px 16px;font-size:13px;box-shadow:none}
 html[data-style="1"] .btn.xs{padding:7px 12px;box-shadow:none}
 html[data-style="1"] .wl-form .btn.primary{background:var(--red);border-color:var(--red)}
-html[data-style="1"] .cta-desk{background:var(--red)}
+html[data-style="1"] .btn.primary.cta-desk{background:var(--red)}
+html[data-style="1"] .btn.send-friend{background:#14A3A0;color:#fff;border-color:#0E7C7A}
+html[data-style="1"] .btn.send-friend:hover{background:#0E8E8B;color:#fff;transform:none}
 html[data-style="1"] header.site{border:0;border-radius:0;box-shadow:0 1px 0 rgba(26,26,26,.06)}
 html[data-style="1"] header.site .bar{padding-top:10px;padding-bottom:10px}
 html[data-style="1"][data-theme="dark"] header.site{box-shadow:0 1px 0 rgba(255,255,255,.06)}
