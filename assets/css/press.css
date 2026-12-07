@@ -1,0 +1,4 @@
+/* press row extras (preview) */
+.press-row img.lg-d{display:none!important}html[data-theme="dark"] .press-row img.lg-l{display:none!important}html[data-theme="dark"] .press-row img.lg-d{display:block!important}
+.press-row img[src*="jelou"]{height:28px}
+.press-row img[src*="tu-manana"]{height:48px;border-radius:8px}
