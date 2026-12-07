@@ -207,3 +207,35 @@ html.pop-lock,html.pop-lock body{overflow:hidden}
  .btn.send-friend.cta-desk{margin-left:auto;padding:8px 12px;font-size:.72rem;max-width:15rem;flex:none}
  .controls{flex:none;margin-left:0}
 }
+
+
+/* Dark mode (toggle + prefers-color-scheme via data-theme) */
+html{background:var(--cream);background-color:var(--cream)}
+.theme-btn{appearance:none;border:0;width:34px;height:34px;border-radius:999px;display:inline-grid;place-items:center;background:var(--paper,#fff);color:var(--ink);cursor:pointer;border:2px solid var(--ink);flex:none}
+.theme-btn .i-moon{display:none}
+html[data-theme="dark"] .theme-btn .i-moon{display:block}
+html[data-theme="dark"] .theme-btn .i-sun{display:none}
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --cream:#15110D;--paper:#1F1913;--ink:#F7F1E6;
+  --yellow:#E8C547;
+}
+html[data-theme="dark"] body{background:var(--cream);color:var(--ink)}
+html[data-theme="dark"] .hero{background:#2A2118;color:var(--ink);border-bottom-color:rgba(255,255,255,.12)}
+html[data-theme="dark"] input[type=email],html[data-theme="dark"] input[type=text],html[data-theme="dark"] select,
+html[data-theme="dark"] .pop-form input[type="email"]{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] .logo-row li,html[data-theme="dark"] .logo-row li:nth-child(n){background:var(--paper);color:var(--ink);box-shadow:0 6px 0 rgba(0,0,0,.55)}
+html[data-theme="dark"] .contents li,html[data-theme="dark"] details,html[data-theme="dark"] .chips a{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] .faq{background:var(--cream)}
+html[data-theme="dark"] .steps li:nth-child(1){background:#3A2428}
+html[data-theme="dark"] .steps li:nth-child(2){background:#3A3420}
+html[data-theme="dark"] .steps li:nth-child(3){background:#1A3332}
+html[data-theme="dark"] .disc-dialog,html[data-theme="dark"] .pop-dialog{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] .proto-bar{background:#000;color:#F6C343}
+
+html[data-theme="dark"] header.site{background:rgba(21,17,13,.94);border-bottom-color:rgba(247,241,230,.28)}
+html[data-theme="dark"] footer.site,html[data-theme="dark"] .trust,html[data-theme="dark"] .topbar{background:#1C1814;color:var(--ink)}
+html[data-theme="dark"] .topbar,html[data-theme="dark"] footer.site .wordmark,html[data-theme="dark"] footer h4{color:var(--yellow)}
+html[data-theme="dark"] .hero .kick{background:#1C1814;color:var(--yellow)}
+html[data-theme="dark"] .badge.soon{background:#1C1814;color:var(--yellow)}
+html[data-theme="dark"] .wl{background:#3A3118;color:var(--ink);border-block-color:rgba(247,241,230,.2)}

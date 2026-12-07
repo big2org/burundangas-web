@@ -208,3 +208,28 @@
       try { history.replaceState(null, '', location.pathname + location.search + url.hash); } catch(err){}
     });
   })();
+
+(function(){
+  var d=document.documentElement;
+  function sync(){
+    var th=d.getAttribute('data-theme');
+    document.querySelectorAll('[data-toggle-theme]').forEach(function(b){
+      b.setAttribute('aria-pressed', String(th==='dark'));
+      b.setAttribute('aria-label', th==='dark' ? 'Modo claro' : 'Modo oscuro');
+    });
+  }
+  function apply(th){ d.setAttribute('data-theme', th); sync(); }
+  document.addEventListener('click', function(e){
+    var b=e.target.closest && e.target.closest('[data-toggle-theme]');
+    if(!b) return;
+    var th=d.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
+    apply(th);
+    try{ localStorage.setItem('bg-theme', th); }catch(err){}
+  });
+  try{
+    var mq=matchMedia('(prefers-color-scheme: dark)');
+    var cb=function(ev){ var saved=null; try{ saved=localStorage.getItem('bg-theme'); }catch(err){} if(!saved) apply(ev.matches?'dark':'light'); };
+    mq.addEventListener ? mq.addEventListener('change', cb) : mq.addListener(cb);
+  }catch(err){}
+  sync();
+})();
