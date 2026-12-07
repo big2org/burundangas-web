@@ -23,7 +23,7 @@
       b.setAttribute('aria-pressed',String(t==='dark'));
       b.setAttribute('title', t==='dark'?dict['js.light']:dict['js.dark']);
     });
-    var c={'1':['#F7F1E6','#15110D'],'2':['#F6F2EB','#141312'],'3':['#F3F0FA','#0B0B14'],'4':['#F6F2EB','#1C1B1A']}[d.getAttribute('data-style')]||['#F7F1E6','#15110D'];
+    var c={'1':['#F7F1E6','#15110D'],'2':['#F6F2EB','#141312'],'3':['#F3F0FA','#0B0B14']}[d.getAttribute('data-style')]||['#F7F1E6','#15110D'];
     document.querySelectorAll('meta[name="theme-color"]').forEach(function(x){x.setAttribute('content',t==='dark'?c[1]:c[0]);x.removeAttribute('media');});
   }
   function applyTheme(t){d.setAttribute('data-theme',t);syncTheme();}
