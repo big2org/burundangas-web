@@ -58,7 +58,7 @@
       '</div></article>';
   }
   /* ---------- brands strip ---------- */
-  var ORDER=['by-burundangas','pascual','maggi','rimith','anthony','cafe-duran','cafe-unido','tropicales','delidas','tio-ivan','quesos-chela','porcofino','sambu','planticeria','don-hermin','talos','cacao-las-minas','cafe-rogusta','mayamei','melo'];
+  var ORDER=['by-burundangas','pascual','maggi','rimith','anthony','cafe-duran','cafe-unido','tropicales','delidas','tio-ivan','quesos-chela','cocos-jonel','my-way','porcofino','sambu','planticeria','don-hermin','talos','cacao-las-minas','cafe-rogusta','mayamei','melo'];
   function renderBrands(){
     D.querySelectorAll('[data-bg-brands]').forEach(function(ul){
       ul.innerHTML=ORDER.map(function(id){var b=BRANDS[id];if(!b)return'';
@@ -113,7 +113,7 @@
   }
   /* ---------- windows ---------- */
   var WIN={
-    chela:{ids:['chela-canasta','chela-doble-crema','chela-mozzarella','chela-bocconcini','chela-griego','chela-yogurt-chicheme','rimith-chicheme','ladona-chicheme','molino-chicheme','jagasa-chicheme'],box:'box-chela-chicheme'},
+    chela:{ids:['chela-canasta','chela-doble-crema','chela-mozzarella','chela-bocconcini','chela-griego','chela-yogurt-chicheme','rimith-chicheme','ladona-chicheme','molino-chicheme','jagasa-chicheme','jonel-agua-pipa','myway-agua-pipa-lata','myway-agua-coco-pulpa','myway-agua-coco-1l'],box:'box-chela-chicheme'},
     cocina:{ids:['bb-chorizo-tableno','bb-bollo-rebanadas','bb-pesada-nance-cups','rimith-empanada-queso-asar','rimith-empanada-queso-blanco','rimith-torrejitas-maiz','rimith-torrejitas-queso','rimith-bollo-mantequilla','melo-bollo','rimith-chorizo-culantro','sambu-chorizo-criollo-4c','porcofino-mediterraneo','rimith-pesada-nance','hermin-manjar','rimith-manjar','hermin-cocada-colores','interior-cocada','talos-codorniz-vinagre','delidas-habanero']}
   };
   function renderWindows(){
@@ -126,7 +126,7 @@
   function renderAll(){if(!DATA)return;renderBrands();renderBoxes();renderWindows();
     D.querySelectorAll('[data-bg-shipbar]').forEach(function(n){n.textContent=DATA.freeShippingText[lang()]});
     D.dispatchEvent(new CustomEvent('bg:catalog-render',{detail:{scope:'page'}}));}
-  var ready=fetch('/assets/data/products.json?v=14',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
+  var ready=fetch('/assets/data/products.json?v=16',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(d){
     DATA=d;d.products.forEach(function(p){PRODUCTS[p.id]=p});d.brands.forEach(function(b){BRANDS[b.id]=b});
     window.BG_CATALOG=d;
     /* cart.js bridge: BG_PRODUCTS (array) in the field names cart.js reads */
