@@ -87,6 +87,11 @@ html.bgc-lock,html.bgc-lock body{overflow:hidden;overscroll-behavior:none}
 .bgc-warn{background:color-mix(in srgb,var(--c-accent) 14%,transparent);border:1.5px solid var(--c-accent);border-radius:10px;padding:8px 12px;font:700 12.5px/1.35 var(--c-font);margin:8px 0}
 .bgc-express{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
 .bgc-ex{height:42px;border-radius:10px;border:0;cursor:pointer;font:700 15px var(--c-font);display:flex;align-items:center;justify-content:center;gap:5px}
+.bgc-ex.cc,.bgc-ex.yp{grid-column:1/-1;height:48px;font-size:16px}
+.bgc-ex.cc{background:#1C1B1A;color:#fff}
+.bgc-ex.cc svg{width:22px;height:22px;flex:0 0 auto}
+.bgc-ex.yp{background:#003DA5;color:#fff;box-shadow:inset 6px 0 0 #FF6A00}
+.bgc-ex.yp .bgc-ex-word{font:800 18px/1 var(--c-disp,var(--c-font));letter-spacing:-.03em}
 .bgc-ex.ap{background:#000;color:#fff}.bgc-ex.gp{background:#fff;color:#3c4043;border:1.5px solid #dadce0}.bgc-ex.lk{background:#00D66F;color:#0b2b1a}
 .bgc-ex svg{height:16px;width:auto}
 .bgc-or{display:flex;align-items:center;gap:10px;color:var(--c-muted);font:700 11px var(--c-font);letter-spacing:.12em;text-transform:uppercase;margin:10px 0}
