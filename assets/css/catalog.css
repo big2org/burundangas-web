@@ -5,7 +5,7 @@
 @media (max-width:720px){.wordmark .wm-b{height:28px}}
 .wordmark i{display:none!important}
 /* free-shipping bar */
-.ship-bar{background:linear-gradient(90deg,var(--mola-teal),#0E7F7C);color:#fff;text-align:center;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;position:relative}
+.ship-bar{background:linear-gradient(90deg,var(--mola-teal),#0E7F7C);color:#fff;text-align:center;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:none;padding:7px 12px;position:relative}
 .ship-bar::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:repeating-linear-gradient(135deg,var(--mola-red) 0 8px,var(--mola-yel) 8px 16px,var(--mola-ink) 16px 24px)}
 @media (max-width:720px){.ship-bar{font-size:10.5px;letter-spacing:.05em}}
 /* brand tiles */
