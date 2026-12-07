@@ -1,9 +1,9 @@
 window.BG_I18N={
 "en": {
 "ship.bar": "FREE SHIPPING on orders over $40",
-"win.chela.kick": "Window · Quesos Chela & Chicheme",
+"win.chela.kick": "Window · Quesos Chela, chicheme & agua de pipa",
 "win.chela.h": "From the Chela fridge, with chicheme on the side.",
-"win.chela.p": "Queso canasta, doble crema, fresh mozzarella and yogurts from Quesos Chela, plus chicheme: ready-to-drink from Rimith and the corn to cook it Chorrera-style at home.",
+"win.chela.p": "Queso canasta, doble crema, fresh mozzarella and yogurts from Quesos Chela, plus chicheme: ready-to-drink from Rimith and the corn to cook it Chorrera-style at home. And agua de pipa (coconut water) from Cocos Jonel and My Way.",
 "win.chela.box": "Chela & Chicheme Box",
 "win.chela.boxp": "Queso canasta + doble crema + yogurt con chicheme + Rimith chicheme. Ships cold, coming soon.",
 "win.coc.kick": "Panamanian kitchen · new",
@@ -213,9 +213,9 @@ window.BG_I18N={
 },
 "es": {
 "ship.bar": "ENVÍO GRATIS en órdenes de más de $40",
-"win.chela.kick": "Vitrina · Quesos Chela y Chicheme",
+"win.chela.kick": "Vitrina · Quesos Chela, chicheme y agua de pipa",
 "win.chela.h": "De la nevera de Chela, con chicheme al lado.",
-"win.chela.p": "Queso canasta, doble crema, mozzarella fresca y yogures de Quesos Chela, más chicheme: listo para tomar de Rimith y el maíz para cocinarlo estilo chorrerano en casa.",
+"win.chela.p": "Queso canasta, doble crema, mozzarella fresca y yogures de Quesos Chela, más chicheme: listo para tomar de Rimith y el maíz para cocinarlo estilo chorrerano en casa. Y agua de pipa de Cocos Jonel y My Way.",
 "win.chela.box": "Caja Chela y Chicheme",
 "win.chela.boxp": "Queso canasta + doble crema + yogurt con chicheme + chicheme Rimith. Viaja frío, muy pronto.",
 "win.coc.kick": "Cocina panameña · nuevo",
