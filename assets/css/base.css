@@ -314,3 +314,24 @@ html[data-theme="dark"] .pop-dialog .lede{color:var(--text2)}
   .pop-dialog{width:100%;max-height:min(92vh,760px);border-radius:24px 24px 0 0;padding:28px 20px calc(20px + env(safe-area-inset-bottom,0px));transform:translateY(24px)}
   .pop-root.is-open .pop-dialog{transform:none}
 }
+
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero-sub{margin:12px 0 0;font-size:clamp(20px,2.4vw,32px);font-weight:700;line-height:1.2;letter-spacing:-.02em;max-width:22ch;color:var(--text)}
+.hero-form{margin:22px 0 18px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:520px}
+.hero-ask{margin:0;font-size:16px;font-weight:700;color:var(--text)}
+.hero-fields{display:flex;flex-wrap:wrap;gap:10px;width:100%}
+.hero-fields input{flex:1 1 200px;min-height:52px;height:52px;max-height:52px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:0 18px;font-size:16px;font-family:var(--font);color:var(--text)}
+.hero-fields input::placeholder{color:var(--muted)}
+.hero-fields input:focus{outline:2px solid var(--accent-text,var(--accent));outline-offset:1px}
+.hero-fields .btn{height:52px;padding:0 28px}
+html[data-style="2"] .hero h1 em{color:var(--accent-text,#A3192A);font-style:normal}
+/* Featured in (preview only) */
+.press{padding:28px 0 40px}
+.press-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 28px;list-style:none;margin:0;padding:0}
+.press-row li{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:120px}
+.press-row img,.press-row .word{height:40px;width:auto;max-width:180px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}
+.press-row .word{display:flex;align-items:center;height:40px;font-weight:800;letter-spacing:-.03em;font-size:18px;color:var(--text);filter:grayscale(1);opacity:.8}
+.press-row li:hover img,.press-row li:hover .word,.press-row li:focus-within img,.press-row li:focus-within .word{filter:none;opacity:1}
+.press-row span{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.press .fine{text-align:center;max-width:640px;margin:16px auto 0;font-size:13px;color:var(--muted)}
+.press .s-head{text-align:center;margin-bottom:22px}

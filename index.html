@@ -18,7 +18,7 @@ d.setAttribute('data-style',s);d.setAttribute('data-theme',t);d.setAttribute('la
 if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},1200)}
 })();
 </script>
-<title data-i18n="title.index">Burundangas · A taste of home, delivered. Panamanian snack boxes in the USA</title>
+<title data-i18n="title.index">Burundangas · ¡Qué Xopa! Panamanian snack boxes in the USA</title>
 <meta name="description" content="Burundangas: curated boxes of Panamanian artisanal snacks and sweets for the Panamanian community in the USA. Starting in Chicago, Los Angeles, New York and Florida. Join the waitlist.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F7F1E6" media="(prefers-color-scheme: light)">
@@ -31,7 +31,7 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Burundangas">
-<meta property="og:title" content="Burundangas · A taste of home, delivered. Panamanian snack boxes in the USA">
+<meta property="og:title" content="Burundangas · ¡Qué Xopa! Panamanian snack boxes in the USA">
 <meta property="og:description" content="Burundangas: curated boxes of Panamanian artisanal snacks and sweets for the Panamanian community in the USA. Starting in Chicago, Los Angeles, New York and Florida. Join the waitlist.">
 <meta property="og:url" content="https://burundangas.com/">
 <meta property="og:image" content="https://burundangas.com/assets/img/og-image.jpg">
@@ -39,9 +39,9 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://burundangas.com/assets/img/og-image.jpg">
-<link rel="stylesheet" href="/assets/css/base.css?v=7">
-<link rel="stylesheet" href="/assets/css/style1.css?v=7">
-<link rel="stylesheet" href="/assets/css/style2.css?v=7">
+<link rel="stylesheet" href="/assets/css/base.css?v=8">
+<link rel="stylesheet" href="/assets/css/style1.css?v=8">
+<link rel="stylesheet" href="/assets/css/style2.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -80,10 +80,21 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <span class="sticker" data-i18n="sticker.home">From Panamá, with antojo</span>
 <div class="hero-copy">
 <span class="kick" data-i18n="hero.kick">Panama in a Box</span>
-<h1 id="h1" data-i18n-html="hero.h1">A taste of <em>home,</em> delivered.</h1>
-<div class="dia" aria-hidden="true"></div>
-<p class="lede" data-i18n="hero.lede">Curated boxes for every craving: sweet, salty, spicy, comfort food and coffee. Panamanian favorites and small-maker finds, packed in one box for the Panamanian community in the USA.</p>
-<div class="cta"><a class="btn primary" href="#waitlist" data-i18n="cta.join">Join the waitlist</a><a class="btn ghost" href="#boxes" data-i18n="cta.see">See the boxes</a></div>
+<h1 id="h1" data-i18n-html="hero.h1">¡Qué <em>Xopa</em>!</h1>
+<p class="hero-sub" data-i18n="hero.sub">A taste of Panamá delivered to your doorstep!</p>
+<form class="hero-form" name="waitlist-hero" method="POST" action="https://formsubmit.co/admin@big-2.org">
+<input type="hidden" name="_subject" value="Burundangas waitlist (hero)">
+<input type="hidden" name="_next" value="https://burundangas.com/thanks.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="source" value="hero">
+<p class="hero-ask" id="hero-ask" data-i18n="hero.ask">Leave us your email</p>
+<label class="vh" for="hero-email" data-i18n="l.email">Email</label>
+<div class="hero-fields">
+<input id="hero-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" data-i18n-placeholder="ph.email">
+<button class="btn primary" type="submit" data-i18n="hero.send">Send</button>
+</div>
+</form>
 <span class="status" data-i18n-html="hero.status"><b>Pre-launch.</b> Our store opens soon.</span>
 <div class="zones-line" data-i18n="topbar">Starting in Chicago · Los Angeles · New York · Florida</div>
 </div></div></section>
@@ -104,6 +115,17 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 </ul>
 <p class="fine" data-i18n="br.fine">Logos and pack photos belong to their brands. This is a private pre-launch preview, not an offer for sale.</p>
 </div></section>
+<section class="s press" id="press" aria-labelledby="press-h"><div class="wrap">
+<div class="s-head"><span class="kick" data-i18n="press.kick">As seen in</span><h2 id="press-h" data-i18n="press.h2">Featured in</h2></div>
+<ul class="press-row">
+<li><img src="/assets/img/press/fox-news.svg" width="72" height="72" alt="Fox News"><span>Fox News</span></li>
+<li class="is-type"><span class="word" aria-hidden="true">PanamaHub USA</span><span>PanamaHub USA</span></li>
+<li><img src="/assets/img/press/business-insider.svg" width="220" height="20" alt="Business Insider"><span>Business Insider</span></li>
+<li><img src="/assets/img/press/rpc-deportes.svg" width="72" height="72" alt="RPC Deportes"><span>RPC Deportes</span></li>
+</ul>
+<p class="fine" data-i18n="press.fine">Logos belong to their publishers. Article links will be added once confirmed.</p>
+</div></section>
+
 <div class="divider d1" aria-hidden="true"></div>
 <section class="s s-boxes" id="boxes" aria-labelledby="boxes-h"><div class="wrap">
 <div class="s-head"><span class="kick" data-i18n="b.kick">The boxes</span><h2 id="boxes-h" data-i18n="b.h2">Pick a box for your craving</h2>
@@ -184,30 +206,8 @@ if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.r
 <div class="dia wide" aria-hidden="true"></div>
 <div class="legal"><span>© 2026 Burundangas</span><span data-i18n="f.legal">Pre-launch: nothing on this site is an offer for sale. Box contents, launch areas and timing may change.</span></div>
 </div></footer>
-<div class="pop-root" id="email-pop" hidden aria-hidden="true">
-<div class="pop-backdrop" data-pop-dismiss></div>
-<div class="pop-dialog" role="dialog" aria-modal="true" aria-labelledby="pop-h" aria-describedby="pop-lede" tabindex="-1">
-<button type="button" class="pop-close" data-pop-dismiss aria-label="Close" data-i18n-aria-label="pop.close">
-<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-</button>
-<p class="kick" data-i18n="pop.kick">Waitlist</p>
-<h2 id="pop-h" data-i18n="pop.h">Get first dibs on the box</h2>
-<p id="pop-lede" class="lede" data-i18n="pop.lede">Leave your email and we will write when the first boxes are ready in your area.</p>
-<form class="pop-form" name="waitlist-popup" method="POST" action="https://formsubmit.co/admin@big-2.org">
-<input type="hidden" name="_subject" value="Burundangas waitlist (popup)">
-<input type="hidden" name="_next" value="https://burundangas.com/thanks.html">
-<input type="hidden" name="_template" value="table">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<input type="hidden" name="source" value="popup">
-<div class="f"><label for="pop-email"><span data-i18n="l.email">Email</span> <span class="req">*</span></label><input id="pop-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" data-i18n-placeholder="ph.email"></div>
-<div class="f"><label for="pop-city"><span data-i18n="pop.city">City &amp; state (optional)</span></label><input id="pop-city" type="text" name="city_state" autocomplete="address-level2" placeholder="e.g. Chicago, IL" data-i18n-placeholder="ph.city"></div>
-<button class="btn primary big" type="submit" data-i18n="l.submit">Join the waitlist</button>
-<p class="fine" data-i18n="l.fine">We will only use your details to tell you about the Burundangas launch.</p>
-</form>
-</div>
-</div>
 
-<script src="/assets/js/i18n.js?v=7"></script>
-<script src="/assets/js/app.js?v=7"></script>
+<script src="/assets/js/i18n.js?v=8"></script>
+<script src="/assets/js/app.js?v=8"></script>
 </body>
 </html>
