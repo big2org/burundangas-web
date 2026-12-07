@@ -186,9 +186,9 @@ html[data-style="4"] .count{font-family:var(--font);font-size:17px;font-weight:6
 html[data-style="4"] .grid{gap:36px 28px;padding:6px 10px 10px 6px}
 html[data-style="4"] .card{background:var(--surface);overflow:visible;box-shadow:var(--pxf),var(--bev);margin:0;transition:none}
 html[data-style="4"] .card:hover{transform:translateY(-4px)}
-html[data-style="4"] .card .ph{position:relative;overflow:hidden;min-height:268px;display:block;border-bottom:4px solid var(--frame);
+html[data-style="4"] .card .ph{position:relative;overflow:hidden;min-height:268px;display:block;padding:0;border-bottom:4px solid var(--frame);
  background:conic-gradient(var(--w1) 25%,var(--w2) 0 50%,var(--w1) 0 75%,var(--w2) 0) 0 0/16px 16px}
-html[data-style="4"] .card .box-lid{display:none}
+html[data-style="4"] .card .box-lid,html[data-style="4"] .card .kraft-box{position:absolute!important;width:1px!important;height:1px!important;max-width:none;margin:-1px!important;padding:0;overflow:hidden;clip:rect(0,0,0,0);border:0;opacity:0}
 html[data-style="4"] .card .ph::before{content:"";position:absolute;left:50%;bottom:22px;width:min(72%,300px);aspect-ratio:48/34;transform:translateX(-50%);background:url(/assets/img/px/box.svg) center/100% 100% no-repeat;image-rendering:pixelated;z-index:1;filter:drop-shadow(8px 8px 0 rgba(0,0,0,.28))}
 html[data-style="4"] .card .burst{position:absolute;inset:0;z-index:2;pointer-events:none}
 html[data-style="4"] .card .burst .p{position:absolute;height:auto;transform:none;filter:drop-shadow(4px 4px 0 rgba(0,0,0,.35));animation:px-bob 1.4s steps(2) infinite}
