@@ -1,0 +1,14 @@
+/* /es/: map catalog.css tokens onto the es design system */
+:root{--bg:#F6F2EB;--surface:#FFFFFF;--surface2:#EEE8DC;--text:#1C1B1A;--text2:#3A3733;--muted:#6A645C;--line:#D3CABB;--accent-text:#9E2628;--ribbon:#D7262E}
+.bgk-p,.bgk-box,.bgk-wbox,.bgk-modal .bgk-mhead{--shadow:0 5px 0 rgba(28,27,26,.85)}
+.bgk-p{border:2px solid var(--ink)}
+.wordmark .wm-b{height:36px}
+.s-windows .bgk-win h3{font-family:var(--display)}
+.ship-bar{text-transform:none!important;letter-spacing:.02em!important;font-size:13px}
+@media (max-width:480px){.wordmark{font-size:1.02rem;gap:4px}.wordmark .wm-b{height:24px}.wordmark i{display:none}.controls{gap:6px}.lang{padding:6px 10px;font-size:.78rem}.ship-bar{font-size:11.5px}}
+/* box bursts as white tiles (match main style 1) */
+.bgk-box .burst{position:absolute;inset:0;z-index:2;pointer-events:none}
+.bgk-box .burst .p{position:absolute!important;height:auto!important;filter:none;bottom:auto}
+.bgk-box .burst .p1{left:5%!important;right:auto!important;bottom:12%!important;top:auto!important;transform:rotate(-12deg)}
+.bgk-box .burst .p2{right:5%!important;left:auto!important;bottom:22%!important;top:auto!important;transform:rotate(11deg)}
+.bgk-box .burst .p3{left:40%!important;right:auto!important;top:6%!important;bottom:auto!important;transform:rotate(6deg)}
