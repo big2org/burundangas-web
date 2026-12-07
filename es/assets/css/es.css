@@ -182,3 +182,27 @@ html.pop-lock,html.pop-lock body{overflow:hidden}
 .rev-nav[data-rev-next]::before{transform:rotate(-45deg);margin-left:12px}
 .rev-nav:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 @media (max-width:799px){.rev-nav{display:none}.rev-carousel{padding:0}}
+
+/* Send-to-a-friend header CTA + mobile subbar */
+.btn.send-friend{background:var(--teal,#14A3A0);color:#fff;border-color:var(--ink,#1C1B1A);box-shadow:0 3px 0 var(--yellow,#F6C343);font-weight:800;letter-spacing:.04em;text-align:center;line-height:1.15;white-space:normal;gap:6px}
+.btn.send-friend:hover{background:#0E8E8B;color:#fff}
+.btn.send-friend .send-ico{flex:none}
+.cta-desk{display:none}
+.subbar{display:flex;flex-direction:column;align-items:stretch;gap:8px;width:min(1180px,100% - 24px);margin:0 auto 10px}
+.subbar-cta{display:flex;align-items:center;gap:8px;min-width:0}
+.subbar-cta .send-friend{flex:1 1 auto;min-width:0;padding:9px 10px;font-size:.7rem;letter-spacing:.03em}
+.subbar-cta .btn.xs{flex:none;padding:8px 12px;font-size:.75rem}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;font-size:.78rem;font-weight:700;text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:999px;background:#fff;border:2px solid var(--ink)}
+@media (max-width:960px){.controls .btn.primary{display:none}.controls{margin-left:auto}}
+@media (max-width:389px){.subbar-cta .send-friend{font-size:.62rem;padding:8px 8px}.subbar-cta .send-ico{display:none}}
+@media (min-width:961px){
+ .subbar{display:none}
+ .cta-desk{display:inline-flex}
+ header.site .bar,.bar{height:auto;min-height:66px;flex-wrap:nowrap;align-items:center;gap:10px}
+ nav.main{margin-left:8px;flex:1 1 auto;min-width:0;gap:0;flex-wrap:nowrap;overflow-x:auto}
+ nav.main a{font-size:.75rem;padding:6px 7px;white-space:nowrap}
+ .btn.send-friend.cta-desk{margin-left:auto;padding:8px 12px;font-size:.72rem;max-width:15rem;flex:none}
+ .controls{flex:none;margin-left:0}
+}
