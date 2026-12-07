@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-style="1" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+(function(){var d=document.documentElement,s,t,l;
+try{s=localStorage.getItem('bg-style-v3');
+if(s!=='1'&&s!=='2'&&s!=='3'){
+var v2=localStorage.getItem('bg-style-v2');
+if(v2==='1'||v2==='2'||v2==='3'){s=v2==='2'?'3':v2==='3'?'2':v2;}
+else{var o=localStorage.getItem('bg-style');s=o==='1'?'2':o==='2'?'1':o==='3'?'3':null;}
+if(s)try{localStorage.setItem('bg-style-v3',s)}catch(e){}}
+t=localStorage.getItem('bg-theme');l=localStorage.getItem('bg-lang')}catch(e){}
+if(s!=='1'&&s!=='2'&&s!=='3')s='1';if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+if(l!=='en'&&l!=='es')l=((navigator.language||'en').toLowerCase().indexOf('es')===0)?'es':'en';
+d.setAttribute('data-style',s);d.setAttribute('data-theme',t);d.setAttribute('lang',l);
+if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},1200)}
+})();
+</script>
+<title>Checkout · Burundangas (prototype)</title>
+<meta name="description" content="Burundangas prototype checkout. No payment is processed.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F7F1E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15110D" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://burundangas.com/checkout/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=13">
+<link rel="stylesheet" href="/assets/css/style1.css?v=13">
+<link rel="stylesheet" href="/assets/css/style2.css?v=13">
+<link rel="stylesheet" href="/assets/css/cart.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="proto-bar" role="note"><span data-i18n="proto.bar">Prototype only · Demonstration purposes · No sales are real</span></div>
+<div class="topbar"><span data-i18n="topbar">Starting in Chicago · Los Angeles · New York · Florida</span></div>
+<header class="site glass">
+<div class="bar">
+<a class="wordmark" href="/" aria-label="Burundangas, home" data-i18n-aria-label="a.home">Burundangas<i aria-hidden="true"></i></a>
+<nav class="main" aria-label="Main" data-i18n-aria-label="a.nav"><a href="/#boxes" data-i18n="nav.boxes">Boxes</a><a href="/#brands" data-i18n="nav.brands">Brands</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#makers" data-i18n="nav.makers">Our makers</a><a href="/#zones" data-i18n="nav.zones">Where we start</a></nav>
+<div class="controls">
+<div class="seg" role="group" aria-label="Design style" data-i18n-aria-label="a.style">
+<button type="button" data-set-style="1" aria-pressed="true" aria-label="Style 1" data-i18n-aria-label="a.s1">1</button><button type="button" data-set-style="2" aria-pressed="false" aria-label="Style 2" data-i18n-aria-label="a.s2">2</button><button type="button" data-set-style="3" aria-pressed="false" aria-label="Style 3" data-i18n-aria-label="a.s3">3</button>
+<span class="seg-thumb" aria-hidden="true"></span></div>
+<div class="seg lang" role="group" aria-label="Language" data-i18n-aria-label="a.lang">
+<button type="button" data-set-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button><button type="button" data-set-lang="es" aria-pressed="false" lang="es" aria-label="Español">ES</button>
+<span class="seg-thumb" aria-hidden="true"></span></div>
+<button type="button" class="theme-btn" data-toggle-theme aria-pressed="false" aria-label="Dark mode" data-i18n-aria-label="a.dark"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z" fill="currentColor"/></svg></button>
+</div>
+<a class="btn primary sm cta-desk" href="/#waitlist" data-i18n="cta.join">Join the waitlist</a>
+</div>
+<div class="subbar">
+<nav class="chips" aria-label="Sections" data-i18n-aria-label="a.navm"><a href="/#boxes" data-i18n="nav.boxes">Boxes</a><a href="/#brands" data-i18n="nav.brands">Brands</a><a href="/#how" data-i18n="nav.how">How it works</a><a href="/#makers" data-i18n="nav.makers">Our makers</a><a href="/#zones" data-i18n="nav.zones">Where we start</a></nav>
+<a class="btn primary xs" href="/#waitlist" data-i18n="cta.joinshort">Waitlist</a>
+</div>
+</header>
+<main id="main"><div class="bgc-page" id="bgc-page" data-page="checkout"><noscript><p>JavaScript is required for the demo cart.</p></noscript></div></main>
+<footer class="site"><div class="wave" aria-hidden="true"></div><div class="wrap">
+<div class="fgrid">
+<div><a class="wordmark" href="/">Burundangas<i aria-hidden="true"></i></a>
+<p class="about" data-i18n="f.about">Panamá's pantry favorites, in curated boxes. Starting in Chicago, Los Angeles, New York and Florida.</p></div>
+<div><h4 data-i18n="f.h1">The boxes</h4><ul><li><a href="/#boxes" data-i18n="f.all">All boxes</a></li><li><a href="/#frozen" data-i18n="f.frozen">Congelados · soon</a></li><li><a href="/#how" data-i18n="nav.how">How it works</a></li></ul></div>
+<div><h4 data-i18n="f.h2">Our story</h4><ul><li><a href="/#makers" data-i18n="f.makers">Our makers &amp; partners</a></li><li><a href="/#zones" data-i18n="nav.zones">Where we start</a></li><li><a href="/#waitlist" data-i18n="cta.join">Join the waitlist</a></li></ul></div>
+<div><h4 data-i18n="f.h3">Contact</h4><ul><li><a href="mailto:hello@burundangas.com">hello@burundangas.com</a></li></ul></div>
+</div>
+<div class="dia wide" aria-hidden="true"></div>
+<div class="legal"><span>© 2026 Burundangas</span><span data-i18n="f.legal">Pre-launch: nothing on this site is an offer for sale. Box contents, launch areas and timing may change.</span></div>
+</div></footer>
+<div class="disc-root" id="disc-pop" hidden>
+<div class="disc-backdrop"></div>
+<div class="disc-dialog" role="dialog" aria-modal="true" aria-labelledby="disc-h" tabindex="-1">
+<div class="disc-band" aria-hidden="true"></div>
+<p class="disc-proto" data-i18n="disc.proto">***PROTOTYPE ONLY***</p>
+<h2 id="disc-h" class="disc-h" data-i18n="disc.h">STRICTLY FOR DEMONSTRATION PURPOSES. NO SALES ARE REAL.</h2>
+<button type="button" class="btn primary disc-ok" data-disc-accept data-i18n="disc.ok">I understand</button>
+</div>
+</div>
+
+
+
+
+<script src="/assets/js/i18n.js?v=13"></script>
+<script src="/assets/js/app.js?v=13"></script>
+<script src="/assets/js/cart.js?v=1"></script>
+<script src="/assets/js/checkout.js?v=1"></script>
+</body>
+</html>
