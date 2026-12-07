@@ -32,9 +32,10 @@ html[data-theme="dark"]{
  color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+html{scroll-behavior:smooth;scroll-padding-top:176px;-webkit-text-size-adjust:100%;background:var(--bg)}
+@media (max-width:959px){html{scroll-padding-top:288px}}
 html.i18n-pending body{opacity:0}
-body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background-color .3s,color .3s}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background-color .3s,color .3s}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;font-weight:800}

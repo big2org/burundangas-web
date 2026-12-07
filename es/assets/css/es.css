@@ -2,8 +2,9 @@
 @font-face{font-family:'Unbounded';src:url('/es/assets/fonts/unbounded.woff2') format('woff2');font-weight:500 900;font-display:swap}
 :root{--red:#9E2628;--red2:#D7262E;--ink:#1C1B1A;--cream:#F6F2EB;--paper:#FFFBF4;--mango:#F28C28;--teal:#14A3A0;--teal-d:#0E7C7A;--yellow:#F6C343;--pink:#E8577E;
 --font:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--display:'Unbounded','Manrope',system-ui,sans-serif;--r:26px;--shadow:0 10px 0 rgba(28,27,26,.9)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:176px}
+@media (max-width:959px){html{scroll-padding-top:268px}}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}a{color:inherit}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}.narrow{width:min(820px,100% - 40px)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:12px;z-index:100}.skip:focus{left:8px}
