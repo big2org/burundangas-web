@@ -12,11 +12,11 @@ if(s!=='1'&&s!=='2'&&s!=='3')s='1';if(t!=='light'&&t!=='dark')t=(window.matchMed
 if(l!=='en'&&l!=='es')l=((navigator.language||'en').toLowerCase().indexOf('es')===0)?'es':'en';
 d.setAttribute('data-style',s);d.setAttribute('data-theme',t);d.setAttribute('lang',l);
 if(l==='es'){d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},1200)}
-if(/onrender\.com$/.test(location.hostname)){var m=document.createElement('meta');m.name='robots';m.content='noindex,nofollow';document.head.appendChild(m)}})();
+})();
 </script>
 <title data-i18n="title.thanks">Thank you · Burundangas</title>
 <meta name="description" content="You're on the Burundangas waitlist.">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F7F1E6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#15110D" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">

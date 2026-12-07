@@ -11,4 +11,4 @@ Static pre-launch site for Burundangas (no build step). Served by Render as a st
 - Strings live in `assets/js/i18n.js` (generated); CSS in `assets/css/base.css` (shared + style 3), `style1.css`, `style2.css`.
 - Fonts: Manrope and Unbounded (SIL OFL 1.1, licenses in `assets/fonts/`).
 - Style 1 is the default “Panamá Snack Box”: rounded, wavy, with real pantry brands (Maggi, Rimith, Anthony, Café Durán, Café Unido) and pack photos bursting from the boxes. Style 2 is Liquid Glass (warmer, rounder). Style 3 is the classic paper/ink design currently on burundangas.com.
-- On `*.onrender.com` hosts a `noindex,nofollow` robots meta is injected. The preview service also sets `X-Robots-Tag: noindex, nofollow` (see `render.yaml`, preview service only).
+- This branch ships a single `noindex,nofollow` robots meta (preview only; production on `main` keeps `index,follow`). `app.js` also rewrites that meta in place on `*.onrender.com`. `render.yaml` documents `X-Robots-Tag: noindex, nofollow` for the preview service only; apply it in the Render Dashboard if the live response header is missing.
