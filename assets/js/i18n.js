@@ -399,7 +399,7 @@ window.BG_I18N={
 "pop.h": "¡Qué <em>Xopa</em>!",
 "pop.lede": "Déjanos tu email",
 "pop.send": "Enviar",
-"pop.skip": "Ahorita no, mi fren",
+"pop.skip": "Ahorita no mi fren",
 "f.about": "Los favoritos de la despensa panameña, en cajas curadas. Arrancamos en Chicago, Los Ángeles, Nueva York y Florida.",
 "f.h1": "Las cajas",
 "f.all": "Todas las cajas",
