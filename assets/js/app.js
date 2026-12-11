@@ -30,7 +30,9 @@
   document.addEventListener('click',function(e){
     var b=e.target.closest('[data-set-style],[data-set-lang],[data-toggle-theme]'); if(!b)return;
     if(b.hasAttribute('data-set-style')){var s=b.getAttribute('data-set-style');applyStyle(s);store('bg-style-v3',s);syncTheme();}
-    else if(b.hasAttribute('data-set-lang')){var l=b.getAttribute('data-set-lang');applyLang(l);store('bg-lang',l);}
+    else if(b.hasAttribute('data-set-lang')){var l=b.getAttribute('data-set-lang');
+      if(l==='es'&&!/^\/es(\/|$)/.test(location.pathname)){var pth=location.pathname,dest='/es/';if(/^\/gifts(\/|$)/.test(pth))dest='/es/regalos/';else if(/^\/cart(\/|$)/.test(pth))dest='/es/carrito/';else if(/^\/checkout(\/|$)/.test(pth))dest='/es/pagar/';store('bg-lang','es');location.href=dest;return;} // Spanish = the separate Panamanian site in /es/
+      applyLang(l);store('bg-lang',l);}
     else {var t=d.getAttribute('data-theme')==='dark'?'light':'dark';applyTheme(t);store('bg-theme',t);}
   });
 
